@@ -9,6 +9,7 @@
 <a href="levels.md"><b>Levels and bosses</b></a> ·
 <a href="progress.md"><b>Progress</b></a>
 </p>
+<h3 align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/">▶ Choose your hero: click through all ten, like in the game</a></h3>
 
 Ten friends leave their tavern to stop the ink that is swallowing the world. Cindervow is a side-view action game for the browser:
 pick a hero, bring three friends along (the computer plays them), and fight through 20 levels in five lands, each with its own boss.

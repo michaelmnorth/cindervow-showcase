@@ -2,6 +2,7 @@
 
 [Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md)
 
+[**Click through the heroes like in the game**](https://michaelmnorth.github.io/cindervow-showcase/)
 
 <a id="michelangelo"></a>
 ## Michelangelo, Bell Knight

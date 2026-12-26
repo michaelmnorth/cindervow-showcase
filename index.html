@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="ink">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cindervow: choose your hero</title>
+<meta name="description" content="The ten heroes of Cindervow, with every move. Click through them like in the game.">
+<meta property="og:title" content="Cindervow: choose your hero">
+<meta property="og:description" content="Ten heroes, every move. Click through them like in the game.">
+<meta property="og:image" content="https://michaelmnorth.github.io/cindervow-showcase/img/scenes/title.jpg">
+<meta name="theme-color" content="#05040a">
+<link rel="icon" href="site/icon.webp">
+<link rel="stylesheet" href="site/menu.css">
+<link rel="stylesheet" href="site/page.css">
+</head>
+<body>
+<div id="stage"><div id="screen" class="on dark sel"><div class="select">
+<h2>Choose your hero</h2>
+<p class="sub">Click a hero to see every move.<span class="keys"> The arrow keys go through all ten.</span></p>
+<div class="cards"><button class="card " data-id="michelangelo" style="--c:60,214,206"><span class="ph"></span><b>Michelangelo</b><i>Bruiser</i></button><button class="card " data-id="josh" style="--c:186,128,255"><span class="ph"></span><b>Elder Gray Cat</b><i>Artillery mage</i></button><button class="card " data-id="mattel" style="--c:255,204,104"><span class="ph"></span><b>Mattle</b><i>Blocking tank</i></button><button class="card " data-id="katie" style="--c:120,222,96"><span class="ph"></span><b>Katie</b><i>Healer</i></button><button class="card " data-id="ryan" style="--c:96,168,255"><span class="ph"></span><b>Ryan</b><i>Rhythm marksman</i></button><button class="card " data-id="bernadette" style="--c:255,74,60"><span class="ph"></span><b>Bernadette</b><i>Commander</i></button><button class="card " data-id="josephine" style="--c:206,220,255"><span class="ph"></span><b>Josephine</b><i>Puppeteer</i></button><button class="card " data-id="adam" style="--c:84,232,140"><span class="ph"></span><b>Adam</b><i>Sentry engineer</i></button><button class="card " data-id="ariel" style="--c:255,96,190"><span class="ph"></span><b>Arielle</b><i>Rogue</i></button><button class="card" data-id="jason" style="--c:255,166,66"><span class="ph"></span><b>Jason</b><i>Bard</i></button></div>
+<div class="sheet"></div>
+<div class="row"><button id="watch" class="big">Watch moves</button><button id="about">About the game</button></div>
+</div></div></div>
+<div id="film" hidden role="dialog" aria-modal="true" aria-labelledby="filmName"><div class="fbox">
+<h3 id="filmName"></h3><div class="ftabs"></div><div class="fpic"><img alt=""></div><p class="fsay"></p><button id="filmX">Close</button>
+</div></div>
+<div style="position:absolute;width:0;height:0;overflow:hidden"><svg width="0" height="0"><defs><filter id="inkE" x="-6%" y="-12%" width="112%" height="124%"><feTurbulence type="fractalNoise" baseFrequency=".022 .034" numOctaves="3" seed="7" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="16" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter><filter id="inkS" x="-8%" y="-30%" width="116%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".05 .09" numOctaves="2" seed="3" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg></div>
+<script src="site/heroes.js"></script>
+<script src="site/clips.js"></script>
+<script src="site/menu.js"></script>
+</body>
+</html>

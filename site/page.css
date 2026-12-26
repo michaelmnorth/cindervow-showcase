@@ -1,0 +1,61 @@
+/* What the website adds to the look of the game's hero menu: the frame, the clip window and the phone layout. */
+html,body{margin:0;height:100%;background:#05040a}
+body{overflow:hidden}
+#stage{position:absolute;width:1280px;height:720px;transform-origin:0 0}
+.live img,.live canvas{display:block;width:100%;height:100%}
+#film{position:fixed;inset:0;z-index:9;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(3,3,8,.82)}
+#film[hidden]{display:none}
+.fbox{position:relative;isolation:isolate;box-sizing:border-box;width:min(1000px,100%);max-height:100%;overflow:auto;padding:26px 34px 22px;text-align:center;color:var(--bone)}
+.fbox::before{content:"";position:absolute;inset:8px;z-index:-1;border-radius:30px 60px 34px 70px/60px 28px 70px 30px;background:radial-gradient(ellipse at 50% 40%,rgba(var(--c),.2),transparent 60%),linear-gradient(150deg,#14132f,#07060f 70%);box-shadow:0 0 0 2px rgba(var(--cyr),.4),0 0 0 7px #040309;filter:url(#inkS)}
+.fbox h3{font-size:30px;color:#f6f1e4}
+.ftabs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px;margin:6px 0 12px}
+#film button{position:relative;isolation:isolate;border:0;background:none;box-shadow:none;padding:9px 16px;font:400 17px/1.1 var(--fd);letter-spacing:.05em;color:#b9b5cc;cursor:pointer}
+#film button::before{content:"";position:absolute;inset:2px;z-index:-1;border-radius:9px 15px 8px 14px/14px 9px 13px 8px;background:linear-gradient(170deg,#17163a,#090814);box-shadow:inset 0 0 0 1px rgba(var(--cyr),.25);filter:url(#inkS)}
+#film button:hover,#film button[aria-selected=true]{color:#f6f1e4}
+#film button[aria-selected=true]::before,#film button:focus-visible::before{box-shadow:inset 0 0 0 2px var(--cy),0 0 12px rgba(var(--cyr),.4)}
+.fpic{display:flex;align-items:center;justify-content:center;height:min(500px,56vh)}
+.fpic img{display:block;max-width:100%;max-height:100%;border-radius:6px}
+.fpic img.wide{width:100%;height:100%;object-fit:contain}
+.fsay{margin:10px auto;max-width:640px;font-size:15px;line-height:1.4;color:#d9d4e4;min-height:1.4em}
+.card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* phones and small windows: the ten heroes in a strip that stays on top, the sheet below in one column */
+html.phone,html.phone body{height:auto}
+html.phone body{overflow:visible}
+html.phone #stage,html.phone #screen{position:static;width:auto;height:auto;transform:none;display:block;overflow:visible}
+html.ink.phone #screen .select{display:block;width:auto;height:auto;max-width:620px;margin:0 auto;padding:14px 0 26px}
+html.ink.phone #screen .select>h2{margin:0 16px;font-size:28px}
+html.ink.phone #screen .select>.sub{margin:4px 16px 8px;font-size:14px}
+html.ink.phone #screen .select>.cards{position:sticky;top:0;z-index:5;display:flex;justify-content:flex-start;gap:12px;overflow-x:auto;padding:12px 16px 12px;background:linear-gradient(#07060f 82%,transparent);scrollbar-width:none}
+html.ink.phone #screen .select .card{flex:0 0 104px;height:96px}
+html.ink.phone #screen .select .card b{font-size:12.5px}
+html.ink.phone #screen .select .sheet{display:block;height:auto;padding:10px 20px 26px}
+html.ink.phone #screen .select .who{width:auto;padding-top:min(392px,96vw)}
+html.ink.phone #screen .select .live{left:50%;top:-4px;width:min(388px,96vw);height:min(424px,104.9vw);margin-left:calc(min(388px,96vw)/-2);background-size:500% 200%}
+html.ink.phone #screen .select .nm{position:relative;left:0;top:0;margin-top:-44px}
+html.ink.phone #screen .select .wt{position:static;padding-top:4px}
+html.ink.phone #screen .select .gb{height:auto;font-size:15px;grid-template-columns:72px 1fr;margin-bottom:6px}
+html.ink.phone #screen .sb{font-size:14px;grid-template-columns:60px 1fr 58px}
+html.ink.phone #screen .select .mt,html.ink.phone #screen .select .mt p{height:auto}
+html.ink.phone #screen .select .mt p{font-size:14px;line-height:1.35;margin-top:4px}
+html.ink.phone #screen .select .sheet .mv{height:auto;max-height:none;font-size:14px;margin-top:8px}
+html.ink.phone #screen .select .pan{height:auto;margin-top:18px}
+html.ink.phone #screen .select .tabs{height:44px;margin:0 0 6px}
+html.ink.phone #screen .select .tabs button{height:42px;padding:0 13px 2px!important;font-size:17px}
+html.ink.phone #screen .select .tp{height:auto;overflow:visible}
+html.ink.phone #screen .select .abs{display:block}
+html.ink.phone #screen .select .pan h4{height:auto;white-space:normal;margin:14px 0 8px;font-size:16px;line-height:1.35}
+html.ink.phone #screen .select .pan h4 span{font-size:13px;margin-left:0;display:block}
+html.ink.phone #screen .select .abr,html.ink.phone #screen .select .abr.r4,html.ink.phone #screen .select .abr.r4:nth-of-type(2),html.ink.phone #screen .select .abr.r3,html.ink.phone #screen .select .hs,html.ink.phone #screen .select .hp,html.ink.phone #screen .select .hn{display:grid;grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto;height:auto!important}
+html.ink.phone #screen .select .ab,html.ink.phone #screen .select .ab.ult{grid-column:auto;height:auto;min-height:92px}
+html.ink.phone #screen .select .ab p,html.ink.phone #screen .select .pan p{font-size:15px;line-height:1.38;height:auto;max-height:none;-webkit-line-clamp:none}
+html.ink.phone #screen .select .abn>b{white-space:normal}
+html.ink.phone #screen .select .row{display:grid;grid-template-columns:1fr;gap:6px;margin:6px 24px 0}
+html.ink.phone #screen .select .row button{min-height:48px}
+html.phone .fbox{padding:24px 18px 18px}
+html.phone .fpic{height:auto;min-height:180px;max-height:58vh}
+html.phone .fpic img{max-height:56vh}
+html.phone .fpic img.wide{height:auto}
+html.phone .keys{display:none}
+html.ink.phone #screen .select .ab.ult .abk i{white-space:normal}
+html.ink.phone #screen .select .ab.ult:has(img) .abk{padding-right:76px}
