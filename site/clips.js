@@ -84,7 +84,7 @@ window.CLIPS={
    "name": "Hard Yes",
    "src": "img/ultimates/ryan.webp",
    "kind": "wide",
-   "text": "Another ultimate. Ryan rides the kick drum like a rolling log, hops across the enemies' heads, and sends the drum into the captain."
+   "text": "Ultimate. Ryan rides the kick drum like a rolling log, hops across the enemies' heads, and sends the drum into the captain."
   }
  ],
  "bernadette": [

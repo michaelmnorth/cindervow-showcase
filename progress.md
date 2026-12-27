@@ -2,11 +2,13 @@
 
 [Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md)
 
-The newest build is **212**. Updated 27 December 2026.
+The newest build is **214**. Updated 27 December 2026.
 
 ## New
 | When | Build | What |
 |---|---|---|
+| 27 Dec | Build 214 | Faster basic attacks for Michelangelo and Mattle, a better barbell throw, Ryan's new move Hard Yes, and new icons |
+| 27 Dec | Build 213 | Smoother on fast screens: up to 60 pictures a second |
 | 27 Dec | Build 212 | A moving title screen with all ten heroes, 44 new ability icons, a new barbell throw for Michelangelo and a drawn basic attack for Arielle |
 | 26 Dec | Build 211 | Mattle's basic attack got a golden swing trail, a painted burst on every hit and smooth stops |
 | 26 Dec | Build 210 | Mattle's basic attack is drawn by hand now: 275 drawings for five shield blows. Plus four new ability icons |
@@ -19,9 +21,9 @@ The newest build is **212**. Updated 27 December 2026.
 ## Being worked on
 | What | Where it stands |
 |---|---|
-| **Basic attacks** | Elder Gray Cat, Katie and Adam are being polished, then Ryan, Bernadette, Jason and Josephine |
+| **Basic attacks** | Elder Gray Cat, Katie and Adam are being polished; Bernadette, Jason and Josephine are next |
 | **Ability icons** | 160 abilities, each with its own picture. The last few are being painted |
-| **The trailer** | a new cut is being checked |
+| **The trailer** | a new cut is being made |
 
 ## Next
 | What | |
