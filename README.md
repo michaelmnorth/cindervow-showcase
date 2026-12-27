@@ -1,7 +1,10 @@
-<p align="center"><img src="img/scenes/title.jpg" alt="Cindervow: ten heroes around the last coal of a dying fire"></p>
-
 <h1 align="center">Cindervow</h1>
 <p align="center"><i>A promise sworn over the last coal of a dying fire.</i></p>
+
+<h2 align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/">Choose your hero: click through all ten</a></h2>
+<p align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/"><img src="img/scenes/choose-your-hero.webp" width="100%" alt="The hero menu with Michelangelo. Click to open it"></a><br>
+<b><a href="https://michaelmnorth.github.io/cindervow-showcase/">▶ Click the picture to open the menu</a></b></p>
+
 <p align="center">
 <a href="heroes.md"><b>Heroes and moves</b></a> ·
 <a href="ultimates.md"><b>Ultimates</b></a> ·
@@ -9,7 +12,8 @@
 <a href="levels.md"><b>Levels and bosses</b></a> ·
 <a href="progress.md"><b>Progress</b></a>
 </p>
-<h3 align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/">▶ Choose your hero: click through all ten, like in the game</a></h3>
+
+<p align="center"><img src="img/scenes/title.jpg" alt="Ten heroes around the last coal of a dying fire"></p>
 
 Ten friends leave their tavern to stop the ink that is swallowing the world. Cindervow is a side-view action game for the browser:
 pick a hero, bring three friends along (the computer plays them), and fight through 20 levels in five lands, each with its own boss.

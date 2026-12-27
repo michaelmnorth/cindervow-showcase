@@ -84,6 +84,8 @@
 
 ![All moves of Arielle](img/heroes/ariel.jpg)
 
+<img src="img/moves/slash-ariel.webp" height="300" alt="The basic attack on key 1: five attacks with both fans"><br>The basic attack on key 1: five attacks with both fans.
+
 [Ultimate: Case Closed](ultimates.md#ariel)
 
 <a id="jason"></a>

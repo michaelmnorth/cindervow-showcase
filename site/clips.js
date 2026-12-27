@@ -137,6 +137,12 @@ window.CLIPS={
    "text": ""
   },
   {
+   "name": "Basic attack",
+   "src": "img/moves/slash-ariel.webp",
+   "kind": "wide",
+   "text": "The basic attack on key 1: five attacks with both fans."
+  },
+  {
    "name": "Case Closed",
    "src": "img/ultimates/ariel.webp",
    "kind": "wide",

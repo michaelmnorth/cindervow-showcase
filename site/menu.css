@@ -17,7 +17,6 @@ button.big{font-family:Marcellus,Georgia,serif;font-size:20px;letter-spacing:.12
 .cards{display:flex;gap:8px;justify-content:center;margin:14px 0}
 .card{width:112px;padding:6px 4px 8px;display:flex;flex-direction:column;align-items:center;gap:2px;position:relative;border-color:rgba(255,255,255,.14)}
 .card .ph{width:98px;height:112px;overflow:hidden;display:block;border-radius:2px;background:#15111f}
-.card img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;filter:saturate(.85)}
 .card b{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;max-width:106px;text-overflow:ellipsis}
 .card i{font-size:11.5px;font-style:normal;color:rgb(var(--c))}
 .card u{position:absolute;top:8px;left:8px;font-size:10.5px;text-decoration:none;font-weight:700;padding:1px 6px;background:rgb(var(--c));color:#0b0916;border-radius:2px}
@@ -32,10 +31,8 @@ button.big{font-family:Marcellus,Georgia,serif;font-size:20px;letter-spacing:.12
 .select .cards{margin:9px 0 10px;gap:7px}
 .select .card{width:108px;padding:5px 4px 6px;background:rgba(14,10,22,.8);border-radius:4px}
 .select .card .ph{width:98px;height:76px}
-.select .card img{object-position:50% 10%}
 .select .card:hover{transform:translateY(-2px)}
 .select .card.me{transform:translateY(-4px)}
-.select .card.me img,.select .card:hover img{filter:none}
 .select .row{margin-top:11px}
 .sheet{display:flex;gap:18px;text-align:left;margin:0 auto;padding:13px 16px 12px;background:linear-gradient(135deg,rgba(var(--c),.11),rgba(12,9,20,.9) 34%);border:1px solid rgba(var(--c),.4);border-radius:6px;box-shadow:0 0 34px rgba(var(--c),.13),inset 0 1px 0 rgba(255,255,255,.05)}
 .who{width:326px;flex:none;display:flex;flex-direction:column}
@@ -137,7 +134,6 @@ html.ink .select>.sheet{grid-area:1/2/5/3}
 html.ink .select .card{width:auto;height:96px;padding:0;border:0;border-radius:0;background:none;position:relative;isolation:isolate;display:block;overflow:visible;transform:none;box-shadow:none;transition:transform .12s}
 html.ink .select .card::before{content:"";position:absolute;inset:0;z-index:-2;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%22220%22%3E%3Cfilter%20id%3D%22g%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.9%22%20numOctaves%3D%222%22%20seed%3D%225%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%20.75%20%200%200%200%200%20.8%20%200%200%200%200%201%20%200%200%200%20.34%20-.15%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22220%22%20height%3D%22220%22%20filter%3D%22url(%23g)%22%2F%3E%3C%2Fsvg%3E"),radial-gradient(ellipse at 50% 100%,rgba(var(--c),.36),transparent 70%),linear-gradient(160deg,#17163a,#090815);border-radius:8px 18px 9px 20px/18px 8px 20px 9px;box-shadow:0 0 0 1.5px rgba(255,255,255,.1),0 0 0 4px #040309;filter:url(#inkS)}
 html.ink .select .card .ph{position:absolute;left:50%;bottom:0;margin-left:-48px;width:96px;height:96px;background:url(faces.webp) 0 0/480px 192px no-repeat;border-radius:0;overflow:visible;z-index:-1;filter:saturate(.7) brightness(.78);transition:filter .12s}
-html.ink .select .card .ph img{display:none}
 html.ink .select .card[data-id="michelangelo"] .ph{background-position:0px 0px}
 html.ink .select .card[data-id="josh"] .ph{background-position:-96px 0px}
 html.ink .select .card[data-id="mattel"] .ph{background-position:-192px 0px}
@@ -236,6 +232,9 @@ html.ink .ab p{margin:3px 0 0;font-size:11.5px;line-height:1.24;color:#cfcadc}
 html.ink .tg{margin-top:3px}
 html.ink .tg em{color:var(--gold);border-color:rgba(var(--gr),.45);border-radius:2px 6px}
 html.ink .kw{color:#9af3ee;border-bottom-color:rgba(var(--cyr),.5)}
+html.ink .select .ab.ult:not(:has(.kidph)) .tg{position:absolute;right:10px;top:8px;margin:0}
+html.ink .select .ab.cb .abn>b{font-size:14.6px;letter-spacing:.01em}
+html.ink .select .ab.cb .abk i{font-size:10px;margin-left:1px;letter-spacing:-.02em}
 html.ink .select .ab.ult .kidph{width:74px;margin:0 0 0 8px}
 html.ink .select .ab.ult .kidph figcaption{font-size:8.4px;line-height:1.5;white-space:nowrap}
 @keyframes ihp{50%{filter:brightness(1.6)}}
