@@ -1,6 +1,6 @@
 <p align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/"><img src="img/scenes/title-screen.webp" width="100%" alt="Cindervow. A promise sworn over the last coal of a dying fire."></a></p>
 
-<p align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/"><img src="img/scenes/choose-your-hero.webp" width="100%" alt="Click here to choose your hero"></a></p>
+<p align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/"><img src="img/scenes/choose-your-hero.webp" width="100%" alt="Choose your hero"><br><picture><source media="(prefers-color-scheme: light)" srcset="img/scenes/click-the-picture-light.webp"><img src="img/scenes/click-the-picture.webp" width="100%" alt="Click the picture above to try every hero"></picture></a></p>
 
 <p align="center">
 <a href="heroes.md"><b>Heroes and moves</b></a> ·
