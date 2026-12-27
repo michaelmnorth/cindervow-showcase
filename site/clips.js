@@ -55,6 +55,12 @@ window.CLIPS={
    "text": ""
   },
   {
+   "name": "Basic attack",
+   "src": "img/moves/slash-mattel.webp",
+   "kind": "wide",
+   "text": "The basic attack on key 1: five shield blows in a row."
+  },
+  {
    "name": "Tower Bash",
    "src": "img/moves/charge-mattel.webp",
    "kind": "wide",

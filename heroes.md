@@ -38,6 +38,8 @@
 
 ![All moves of Mattle](img/heroes/mattel.jpg)
 
+<img src="img/moves/slash-mattel.webp" height="300" alt="The basic attack on key 1: five shield blows in a row"><br>The basic attack on key 1: five shield blows in a row.
+
 <img src="img/moves/charge-mattel.webp" height="240" alt="Tower Bash, the shield charge on key 3"><br>Tower Bash, the shield charge on key 3.
 
 [Ultimate: The Next Level of Calves](ultimates.md#mattel)
