@@ -109,10 +109,10 @@ window.CLIPS={
    "text": "Little Helpers on key E: we all fall down."
   },
   {
-   "name": "Take a Bow",
+   "name": "Double Trouble",
    "src": "img/ultimates/josephine.webp",
    "kind": "wide",
-   "text": "Another ultimate. Puppet strings make the enemies dance and take a bow. Then two helpers hop out of the lantern and let one rip."
+   "text": "Ultimate. Puppet strings make the enemies dance and take a bow. Then two helpers hop out of the lantern and let one rip."
   }
  ],
  "adam": [

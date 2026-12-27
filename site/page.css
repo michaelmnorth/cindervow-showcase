@@ -19,43 +19,98 @@ body{overflow:hidden}
 .fsay{margin:10px auto;max-width:640px;font-size:15px;line-height:1.4;color:#d9d4e4;min-height:1.4em}
 .card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 
-/* phones and small windows: the ten heroes in a strip that stays on top, the sheet below in one column */
+/* phones and small windows: a hero fits on one screen. All ten on top, the figure beside the numbers, the ten abilities as icons;
+   a tap on an icon shows what it does (.det, filled by menu.js). Sideways the same parts stand in three columns. */
+.det,.also{display:none}
 html.phone,html.phone body{height:auto}
-html.phone body{overflow:visible}
+html.phone body{overflow:visible;-webkit-text-size-adjust:100%}
 html.phone #stage,html.phone #screen{position:static;width:auto;height:auto;transform:none;display:block;overflow:visible}
-html.ink.phone #screen .select{display:block;width:auto;height:auto;max-width:620px;margin:0 auto;padding:14px 0 26px}
-html.ink.phone #screen .select>h2{margin:0 16px;font-size:28px}
-html.ink.phone #screen .select>.sub{margin:4px 16px 8px;font-size:14px}
-html.ink.phone #screen .select>.cards{position:sticky;top:0;z-index:5;display:flex;justify-content:flex-start;gap:12px;overflow-x:auto;padding:12px 16px 12px;background:linear-gradient(#07060f 82%,transparent);scrollbar-width:none}
-html.ink.phone #screen .select .card{flex:0 0 104px;height:96px}
-html.ink.phone #screen .select .card b{font-size:12.5px}
-html.ink.phone #screen .select .sheet{display:block;height:auto;padding:10px 20px 26px}
-html.ink.phone #screen .select .who{width:auto;padding-top:min(392px,96vw)}
-html.ink.phone #screen .select .live{left:50%;top:-4px;width:min(388px,96vw);height:min(424px,104.9vw);margin-left:calc(min(388px,96vw)/-2);background-size:500% 200%}
-html.ink.phone #screen .select .nm{position:relative;left:0;top:0;margin-top:-44px}
-html.ink.phone #screen .select .wt{position:static;padding-top:4px}
-html.ink.phone #screen .select .gb{height:auto;font-size:15px;grid-template-columns:72px 1fr;margin-bottom:6px}
-html.ink.phone #screen .sb{font-size:14px;grid-template-columns:60px 1fr 58px}
-html.ink.phone #screen .select .mt,html.ink.phone #screen .select .mt p{height:auto}
-html.ink.phone #screen .select .mt p{font-size:14px;line-height:1.35;margin-top:4px}
-html.ink.phone #screen .select .sheet .mv{height:auto;max-height:none;font-size:14px;margin-top:8px}
-html.ink.phone #screen .select .pan{height:auto;margin-top:18px}
-html.ink.phone #screen .select .tabs{height:44px;margin:0 0 6px}
-html.ink.phone #screen .select .tabs button{height:42px;padding:0 13px 2px!important;font-size:17px}
+html.phone .keys{display:none}
+html.ink.phone #screen .select{box-sizing:border-box;display:flex;flex-direction:column;width:auto;height:auto;min-height:100vh;min-height:100dvh;max-width:560px;margin:0 auto;padding:6px 0 4px;gap:0}
+html.ink.phone #screen .select>h2,html.ink.phone #screen .select>.sub{display:none}
+html.ink.phone #screen .select>.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:57px;gap:5px;padding:0 9px;overflow:visible;position:static;background:none}
+html.ink.phone #screen .select .card{width:auto;height:auto;min-width:0}
+html.ink.phone #screen .select .card .ph{transform:scale(.66);transform-origin:50% 100%}
+html.ink.phone #screen .select .card b{padding:9px 0 3px;font-size:10.5px;letter-spacing:0;white-space:nowrap}
+html.ink.phone #screen .select .card u{top:0;left:0;font-size:8px;padding:2px 4px}
+html.ink.phone #screen .select .sheet{flex:1;display:flex;flex-direction:column;height:auto;margin-top:2px;padding:11px 18px 9px}
+html.ink.phone #screen .select .who{position:relative;display:block;width:auto;height:auto;padding:0 0 0 43%;min-height:180px}
+html.ink.phone #screen .select .nm::before,html.ink.phone #screen .select .wt::before,html.ink.phone #screen .select .wt::after{display:none}
+html.ink.phone #screen .select .wt{background:none}
+html.ink.phone #screen .select .live{left:-12px;top:-8px;width:calc(43% + 14px);height:auto;aspect-ratio:388/424;margin:0;background-size:500% 200%}
+html.ink.phone #screen .select .live.f-michelangelo{background-position:0 0}html.ink.phone #screen .select .live.f-josh{background-position:25% 0}html.ink.phone #screen .select .live.f-mattel{background-position:50% 0}html.ink.phone #screen .select .live.f-katie{background-position:75% 0}html.ink.phone #screen .select .live.f-ryan{background-position:100% 0}
+html.ink.phone #screen .select .live.f-bernadette{background-position:0 100%}html.ink.phone #screen .select .live.f-josephine{background-position:25% 100%}html.ink.phone #screen .select .live.f-adam{background-position:50% 100%}html.ink.phone #screen .select .live.f-ariel{background-position:75% 100%}html.ink.phone #screen .select .live.f-jason{background-position:100% 100%}
+html.ink.phone #screen .select .nm{position:static;height:auto;margin:0;text-align:left}
+html.ink.phone #screen .select .nm h3{font-size:24px;line-height:28px;height:28px;margin:0}
+html.ink.phone #screen .select .nm .job{font-size:13.5px;line-height:1.2;height:auto;white-space:normal;letter-spacing:.04em;margin:1px 0 5px}
+html.ink.phone #screen .select .nm .job i{font-size:11.3px;margin-left:3px;letter-spacing:-.01em}
+html.ink.phone #screen .select .wt{position:static;width:auto;height:auto;padding:0;margin:0}
+html.ink.phone #screen .select .gb{display:block;height:auto;font-size:12.2px;line-height:1.25;margin:0 0 2px}
+html.ink.phone #screen .select .gb b{display:inline;font-size:13px;margin-right:6px;border:0;padding:0}
+html.ink.phone #screen .sb{font-size:12px;grid-template-columns:42px 1fr 44px;margin:2px 0}
+html.ink.phone #screen .select .mt{height:auto;margin:3px 0 0}
+html.ink.phone #screen .select .mt b{font-size:12.5px}
+html.ink.phone #screen .select .wt .mt p,html.ink.phone #screen .select .wt .mv{display:none}
+html.ink.phone #screen .select .also{display:block;font-size:14px;line-height:1.38;color:#d9d4e4}
+html.ink.phone #screen .select .also .mv{display:flex;height:auto;min-height:0;max-height:none;font-size:14px;line-height:1.35;margin:8px 0 0}
+html.ink.phone #screen .select .pan{flex:1;display:flex;flex-direction:column;height:auto;margin-top:0}
+html.ink.phone #screen .select .tabs{height:36px;margin:0 0 2px;flex:none}
+html.ink.phone #screen .select .tabs button{height:36px;padding:0 13px 2px!important;font-size:15px}
 html.ink.phone #screen .select .tp{height:auto;overflow:visible}
-html.ink.phone #screen .select .abs{display:block}
-html.ink.phone #screen .select .pan h4{height:auto;white-space:normal;margin:14px 0 8px;font-size:16px;line-height:1.35}
-html.ink.phone #screen .select .pan h4 span{font-size:13px;margin-left:0;display:block}
-html.ink.phone #screen .select .abr,html.ink.phone #screen .select .abr.r4,html.ink.phone #screen .select .abr.r4:nth-of-type(2),html.ink.phone #screen .select .abr.r3,html.ink.phone #screen .select .hs,html.ink.phone #screen .select .hp,html.ink.phone #screen .select .hn{display:grid;grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto;height:auto!important}
-html.ink.phone #screen .select .ab,html.ink.phone #screen .select .ab.ult{grid-column:auto;height:auto;min-height:92px}
-html.ink.phone #screen .select .ab p,html.ink.phone #screen .select .pan p{font-size:15px;line-height:1.38;height:auto;max-height:none;-webkit-line-clamp:none}
-html.ink.phone #screen .select .abn>b{white-space:normal}
-html.ink.phone #screen .select .row{display:grid;grid-template-columns:1fr;gap:6px;margin:6px 24px 0}
-html.ink.phone #screen .select .row button{min-height:48px}
+html.ink.phone #screen .select .tp#hp-moves:not([hidden]){flex:1;display:flex;flex-direction:column}
+html.ink.phone #screen .select .abs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px 4px;height:auto}
+html.ink.phone #screen .select .abs h4{display:none}
+html.ink.phone #screen .select .abs .abr{display:contents}
+html.ink.phone #screen .select .abs .ab{grid-column:auto;display:block;height:auto;min-height:68px;padding:3px 0 0;border-radius:0;margin:0;text-align:center;background:none;border:0;box-shadow:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+html.ink.phone #screen .select .abs .ab::before,html.ink.phone #screen .select .abs .ab::after{display:none}
+html.ink.phone #screen .select .abs .ab>p,html.ink.phone #screen .select .abs .tg,html.ink.phone #screen .select .abs .kidph,html.ink.phone #screen .select .abs .abk i,html.ink.phone #screen .select .abs .abk em{display:none}
+html.ink.phone #screen .select .abs .abh{position:relative;display:block;height:auto;margin:0;padding:0}
+html.ink.phone #screen .select .abs .ic{position:static;display:block;width:46px;height:46px;margin:0 auto;border-radius:9px;opacity:.8}
+html.ink.phone #screen .select .abs .ab.sel .ic{opacity:1;box-shadow:0 0 0 2px var(--gold),0 0 12px rgba(244,213,138,.45)}
+html.ink.phone #screen .select .abs .abn{display:block;padding:0}
+html.ink.phone #screen .select .abs .abn>b{display:block;overflow:visible;font-size:11px;line-height:1.05;letter-spacing:0;white-space:normal;margin-top:4px;color:#cfc9da}
+html.ink.phone #screen .select .abs .ab.sel .abn>b{color:#fbe9b8}
+html.ink.phone #screen .select .abs .abk{position:absolute;left:0;right:0;top:33px;display:flex;justify-content:center;gap:1px;margin:0;height:auto}
+html.ink.phone #screen .select .abs .abk kbd{min-width:0;height:15px;padding:0 4px;font-size:10px;line-height:15px;margin:0}
+html.ink.phone #screen .select .det{display:block;flex:1;min-height:74px;margin-top:3px;padding:5px 10px;text-align:left;border-radius:10px;background:rgba(8,8,22,.62);border:0;box-shadow:inset 3px 0 0 rgba(var(--cyr),.55)}
+html.ink.phone #screen .select .det .abn{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 9px;padding:0}
+html.ink.phone #screen .select .det .abn>b{font-size:16px;white-space:normal;color:#f6f1e4}
+html.ink.phone #screen .select .det .abk{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:0;font-size:12px}
+html.ink.phone #screen .select .det .abk i{white-space:normal;font-size:12px}
+html.ink.phone #screen .select .det p{display:block;height:auto;max-height:none;margin:3px 0 0;font-size:13px;line-height:1.3;overflow:visible;-webkit-line-clamp:none}
+html.ink.phone #screen .select .det .tg{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0}
+html.ink.phone #screen .select .how h4{height:auto;white-space:normal;margin:14px 0 8px;font-size:16px;line-height:1.35}
+html.ink.phone #screen .select .how h4 span{font-size:13px;margin-left:0;display:block}
+html.ink.phone #screen .select .hs,html.ink.phone #screen .select .hp,html.ink.phone #screen .select .hn{display:grid;grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto;height:auto!important}
+html.ink.phone #screen .select .how p{font-size:14px;line-height:1.38;height:auto;max-height:none;-webkit-line-clamp:none}
+html.ink.phone #screen .select .row{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:2px 12px 0}
+html.ink.phone #screen .select .row button{min-height:42px;font-size:16px;padding:5px 4px}
 html.phone .fbox{padding:24px 18px 18px}
 html.phone .fpic{height:auto;min-height:180px;max-height:58vh}
 html.phone .fpic img{max-height:56vh}
 html.phone .fpic img.wide{height:auto}
-html.phone .keys{display:none}
-html.ink.phone #screen .select .ab.ult .abk i{white-space:normal}
-html.ink.phone #screen .select .ab.ult:has(img) .abk{padding-right:76px}
+
+/* sideways */
+html.ink.phone.side #screen .select{display:grid;grid-template-columns:minmax(150px,21%) 1fr;grid-template-rows:1fr auto;max-width:none;padding:6px 6px 4px;height:100vh;height:100dvh;min-height:300px}
+html.ink.phone.side #screen .select>.cards{grid-area:1/1;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,1fr);grid-auto-rows:auto;gap:3px;padding:0 0 0 4px;min-height:0}
+html.ink.phone.side #screen .select .card{min-height:0}
+html.ink.phone.side #screen .select .card .ph{transform:scale(.6)}
+html.ink.phone.side #screen .select .row{grid-area:2/1;grid-template-columns:1fr;gap:0;margin:2px 0 0 4px}
+html.ink.phone.side #screen .select .row button{min-height:32px;font-size:14px;padding:3px}
+html.ink.phone.side #screen .select .sheet{grid-area:1/2/3/3;display:grid;grid-template-columns:40% 1fr;gap:0 14px;margin:0;padding:10px 18px 8px;min-height:0}
+html.ink.phone.side #screen .select .who{padding-left:41%;min-height:0;overflow:visible}
+html.ink.phone.side #screen .select .live{width:calc(41% + 14px)}
+html.ink.phone.side #screen .select .nm h3{font-size:20px;letter-spacing:.01em}
+html.ink.phone.side #screen .select .nm .job i{display:none}
+html.ink.phone.side #screen .select .pan{margin:0;min-height:0;overflow-y:auto}
+html.ink.phone.side #screen .select .abs .ab{min-height:66px}
+html.ink.phone.side #screen .select .abs .ic{width:42px;height:42px}
+html.ink.phone.side #screen .select .abs .abk{top:29px}
+html.ink.phone.side #screen .select .det{min-height:70px}
+html.phone.side .fbox{padding:10px 18px;display:grid;grid-template-columns:1fr auto;gap:0 14px;align-items:center;width:auto;max-width:100%}
+html.phone.side .fbox h3{font-size:20px;text-align:left}
+html.phone.side .ftabs{grid-area:2/2;flex-direction:column;margin:0}
+html.phone.side .fpic{grid-area:2/1;min-height:0;max-height:none;height:62vh}
+html.phone.side .fpic img,html.phone.side .fpic img.wide{width:auto;height:auto;max-width:100%;max-height:62vh}
+html.phone.side .fsay{grid-area:3/1/4/3;margin:4px 0 0;max-width:none;font-size:13px}
+html.phone.side #filmX{grid-area:1/2}

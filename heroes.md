@@ -68,7 +68,7 @@
 
 <img src="img/moves/ring-josephine.webp" height="300" alt="Little Helpers on key E: we all fall down"><br>Little Helpers on key E: we all fall down.
 
-[Ultimate: Take a Bow](ultimates.md#josephine)
+[Ultimate: Double Trouble](ultimates.md#josephine)
 
 <a id="adam"></a>
 ## Adam, Rune Engineer

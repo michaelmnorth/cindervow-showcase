@@ -14,7 +14,7 @@ One big move per hero. In the game today: Michelangelo, Elder Gray Cat, Mattle a
 <td align="center" valign="top" width="50%"><a id="ryan"></a><img src="img/ultimates/ryan.webp" alt="Hard Yes"><br><b>Ryan: Hard Yes</b><br>Ryan rides the kick drum like a rolling log, hops across the enemies' heads, and sends the drum into the captain.</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a id="josephine"></a><img src="img/ultimates/josephine.webp" alt="Take a Bow"><br><b>Josephine: Take a Bow</b><br>Puppet strings make the enemies dance and take a bow. Then two helpers hop out of the lantern and let one rip.</td>
+<td align="center" valign="top" width="50%"><a id="josephine"></a><img src="img/ultimates/josephine.webp" alt="Double Trouble"><br><b>Josephine: Double Trouble</b><br>Puppet strings make the enemies dance and take a bow. Then two helpers hop out of the lantern and let one rip.</td>
 <td align="center" valign="top" width="50%"><a id="adam"></a><img src="img/ultimates/adam.webp" alt="High Five"><br><b>Adam: High Five</b><br>A sentry rebuilds itself as a giant golden glove. High five, down low, too slow.</td>
 </tr>
 <tr>
