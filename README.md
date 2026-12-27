@@ -10,15 +10,17 @@
 <a href="progress.md"><b>Progress</b></a>
 </p>
 
-Ten friends leave their tavern to stop the ink that is swallowing the world. Cindervow is a side-view action game for the browser:
-pick a hero, bring three friends along (the computer plays them), and fight through 20 levels in five lands, each with its own boss.
+A cindervow is a promise sworn over the last coal of a dying fire. As long as the coal glows, the promise holds.
+
+A great bell used to light every hearth in the land each evening. Then the king who guarded it swallowed its flame, the bell fell silent, and living ink began to pour out and drown the world. The last fire burns in a small tavern. Ten friends each take a coal from it and swear to carry the fire back to the bell.
+
+Cindervow is a side-view action game that runs in your browser. Pick one of ten heroes, bring three friends along (the computer plays them), and fight through 20 levels in five lands, each with its own boss.
 
 It's still being made. [See what's done and what's next](progress.md).
 
 ## Trailer
-<!-- TRAILER: when the final cut is approved, link it here. -->
-<p align="center"><img src="img/scenes/leaving-the-tavern.jpg" width="720" alt="Ten heroes leave the tavern"><br>
-<b>Coming soon.</b></p>
+<!-- TRAILER: made by scripts/showcase/trailer.py. -->
+<p align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/trailer/"><img src="img/scenes/trailer.jpg" width="720" alt="Play the trailer"></a></p>
 
 ## In motion
 <table>

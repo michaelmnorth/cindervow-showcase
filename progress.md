@@ -7,6 +7,7 @@ The newest build is **214**. Updated 27 December 2026.
 ## New
 | When | Build | What |
 |---|---|---|
+| 27 Dec | Trailer | The first full trailer is on the front page: two and a half minutes, all ten heroes |
 | 27 Dec | Build 214 | Faster basic attacks for Michelangelo and Mattle, a better barbell throw, Ryan's new move Hard Yes, and new icons |
 | 27 Dec | Build 213 | Smoother on fast screens: up to 60 pictures a second |
 | 27 Dec | Build 212 | A moving title screen with all ten heroes, 44 new ability icons, a new barbell throw for Michelangelo and a drawn basic attack for Arielle |
@@ -23,7 +24,6 @@ The newest build is **214**. Updated 27 December 2026.
 |---|---|
 | **Basic attacks** | Elder Gray Cat, Katie and Adam are being polished; Bernadette, Jason and Josephine are next |
 | **Ability icons** | 160 abilities, each with its own picture. The last few are being painted |
-| **The trailer** | a new cut is being made |
 
 ## Next
 | What | |
@@ -48,4 +48,4 @@ The newest build is **214**. Updated 27 December 2026.
 | [Arielle](heroes.md#ariel) | ✅ | ✅ | ✅ | · | · |
 | [Jason](heroes.md#jason) | ✅ | ✅ | · | · | · |
 
-**Levels:** all 20 can be played from start to finish, each with its own boss. Right now most of the work goes into the drawings and the trailer.
+**Levels:** all 20 can be played from start to finish, each with its own boss. Right now most of the work goes into the drawings.
