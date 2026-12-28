@@ -1,6 +1,6 @@
 # Twenty levels, twenty bosses
 
-[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md)
+[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
 ## Act 1: Emberhold Keep
 <table>

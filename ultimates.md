@@ -1,6 +1,6 @@
 # Ten ultimates
 
-[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md)
+[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
 One big move per hero. In the game today: Michelangelo, Elder Gray Cat, Mattle and Josephine. The other clips are early versions, made before the newest drawings.
 

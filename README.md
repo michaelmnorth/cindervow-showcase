@@ -7,7 +7,8 @@
 <a href="ultimates.md"><b>Ultimates</b></a> ·
 <a href="combos.md"><b>360 combos</b></a> ·
 <a href="levels.md"><b>Levels and bosses</b></a> ·
-<a href="progress.md"><b>Progress</b></a>
+<a href="progress.md"><b>Progress</b></a> ·
+<a href="tools.md"><b>Tools</b></a>
 </p>
 
 A cindervow is a promise sworn over the last coal of a dying fire. As long as the coal glows, the promise holds.

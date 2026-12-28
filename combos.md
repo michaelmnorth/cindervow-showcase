@@ -1,6 +1,6 @@
 # 360 player combos
 
-[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md)
+[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
 Any two heroes can chain a move: one opens with **Q** or **E**, a ring appears, the friend answers with **Q** or **E**. Every pair has its own 8.
 
