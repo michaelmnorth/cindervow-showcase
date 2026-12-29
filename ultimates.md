@@ -2,7 +2,7 @@
 
 [Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
-One big move per hero, all ten in the game. The clips of Michelangelo, Elder Gray Cat, Katie, Mattle, Josephine and Arrielle are the newest. The others are early versions.
+One big move per hero, all ten in the game.
 
 <table>
 <tr>
@@ -14,16 +14,16 @@ One big move per hero, all ten in the game. The clips of Michelangelo, Elder Gra
 <td align="center" valign="top" width="50%"><a id="mattel"></a><img src="img/ultimates/mattel.webp" alt="The Next Level of Calves"><br><b>Mattle: The Next Level of Calves</b><br>Mattle plants the shield, turns around and lets the calves do the talking. The enemies fall in love and faint.</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a id="ryan"></a><img src="img/ultimates/ryan.webp" alt="Hard Yes"><br><b>Ryan: Hard Yes</b><br>Ryan rides the kick drum like a rolling log, hops across the enemies' heads, and sends the drum into the captain.</td>
+<td align="center" valign="top" width="50%"><a id="ryan"></a><img src="img/ultimates/ryan.webp" alt="Drum Storm"><br><b>Ryan: Drum Storm</b><br>Drums crash down on the enemies, one stick into the big bass drum goes BOOOOM, and drumsticks rain from above. The cymbal lands last.</td>
+<td align="center" valign="top" width="50%"><a id="bernadette"></a><img src="img/ultimates/bernadette.webp" alt="Board Flip"><br><b>Bernadette: Board Flip</b><br>A giant chessboard breaks out of the ground under the enemies. Check. Then the whole table gets flipped, and a rook comes down on top. Mate.</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%"><a id="josephine"></a><img src="img/ultimates/josephine.webp" alt="Double Trouble"><br><b>Josephine: Double Trouble</b><br>Puppet strings make the enemies dance and take a bow. Then Avalon and Ansel hop out of the lantern and let one rip.</td>
+<td align="center" valign="top" width="50%"><a id="adam"></a><img src="img/ultimates/adam.webp" alt="High Five"><br><b>Adam: High Five</b><br>A giant golden glove takes a swing for a high five, then goes down low. Too slow gets a flick, and a round of applause ends it.</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a id="adam"></a><img src="img/ultimates/adam.webp" alt="High Five"><br><b>Adam: High Five</b><br>A sentry rebuilds itself as a giant golden glove. High five, down low, too slow.</td>
 <td align="center" valign="top" width="50%"><a id="arrielle"></a><a id="ariel"></a><img src="img/ultimates/arrielle.webp" alt="Case Closed"><br><b>Arrielle: Case Closed</b><br>Arrielle dances across her flying fans, and a stained glass window grows behind her. One snap of the fan, and it shatters.</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%"><a id="bernadette"></a><img src="img/moves/walk-bernadette.webp" height="170" alt="Bernadette"><br><i>Being redrawn</i><br><b>Bernadette: Table Flip</b><br>A chessboard rolls out under everyone. Piece by piece, check, and then the whole board gets flipped. Mate.</td>
-<td align="center" valign="top" width="50%"><a id="jason"></a><img src="img/moves/walk-jason.webp" height="170" alt="Jason"><br><i>Being redrawn</i><br><b>Jason: Good Night, Cindervow</b><br>A burning knee slide, a crowd surf on tiny ink fans, and the guitar breaks over the captain.</td>
+<td align="center" valign="top" width="50%"><a id="jason"></a><img src="img/ultimates/jason.webp" alt="Good Night, Cindervow"><br><b>Jason: Good Night, Cindervow</b><br>One chord knocks the enemies into a crowd of raised hands. The crowd passes them up to the stage, and the guitar breaks over them. Encore!</td>
 </tr>
 </table>
 

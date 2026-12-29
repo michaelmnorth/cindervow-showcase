@@ -50,7 +50,7 @@
 
 ![All moves of Ryan](img/heroes/ryan.jpg)
 
-[Ultimate: Hard Yes](ultimates.md#ryan)
+[Ultimate: Drum Storm](ultimates.md#ryan)
 
 <a id="bernadette"></a>
 ## Bernadette, Cinder Marshal
@@ -58,7 +58,7 @@
 
 ![All moves of Bernadette](img/heroes/bernadette.jpg)
 
-[Ultimate: Table Flip](ultimates.md#bernadette)
+[Ultimate: Board Flip](ultimates.md#bernadette)
 
 <a id="josephine"></a>
 ## Josephine, Lantern Witch

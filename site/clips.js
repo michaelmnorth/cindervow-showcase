@@ -87,10 +87,10 @@ window.CLIPS={
    "text": ""
   },
   {
-   "name": "Hard Yes",
+   "name": "Drum Storm",
    "src": "img/ultimates/ryan.webp",
    "kind": "wide",
-   "text": "Ultimate. Ryan rides the kick drum like a rolling log, hops across the enemies' heads, and sends the drum into the captain."
+   "text": "Ultimate. Drums crash down on the enemies, one stick into the big bass drum goes BOOOOM, and drumsticks rain from above. The cymbal lands last."
   }
  ],
  "bernadette": [
@@ -99,6 +99,12 @@ window.CLIPS={
    "src": "img/moves/walk-bernadette.webp",
    "kind": "tall",
    "text": ""
+  },
+  {
+   "name": "Board Flip",
+   "src": "img/ultimates/bernadette.webp",
+   "kind": "wide",
+   "text": "Ultimate. A giant chessboard breaks out of the ground under the enemies. Check. Then the whole table gets flipped, and a rook comes down on top. Mate."
   }
  ],
  "josephine": [
@@ -132,7 +138,7 @@ window.CLIPS={
    "name": "High Five",
    "src": "img/ultimates/adam.webp",
    "kind": "wide",
-   "text": "Ultimate. A sentry rebuilds itself as a giant golden glove. High five, down low, too slow."
+   "text": "Ultimate. A giant golden glove takes a swing for a high five, then goes down low. Too slow gets a flick, and a round of applause ends it."
   }
  ],
  "arrielle": [
@@ -161,6 +167,12 @@ window.CLIPS={
    "src": "img/moves/walk-jason.webp",
    "kind": "tall",
    "text": ""
+  },
+  {
+   "name": "Good Night, Cindervow",
+   "src": "img/ultimates/jason.webp",
+   "kind": "wide",
+   "text": "Ultimate. One chord knocks the enemies into a crowd of raised hands. The crowd passes them up to the stage, and the guitar breaks over them. Encore!"
   }
  ]
 };
