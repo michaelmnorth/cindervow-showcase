@@ -19,9 +19,13 @@ Cindervow is a side-view action game that runs in your browser. Pick one of ten 
 
 It's still being made. [See what's done and what's next](progress.md).
 
-## Trailer
-<!-- TRAILER: made by scripts/showcase/trailer.py. -->
-<p align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/trailer/"><img src="img/scenes/trailer.jpg" width="720" alt="Play the trailer"></a></p>
+## Trailer 1
+<!-- made by scripts/showcase/trailer.py -->
+<p align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/trailer/"><img src="img/scenes/trailer.jpg" width="720" alt="Play Trailer 1"></a><br><a href="https://youtu.be/SmS9j-E-fbo">Watch on YouTube</a></p>
+
+## Trailer 2: Ultimate Showcase
+<!-- made by scripts/showcase/trailer.py -->
+<p align="center"><a href="https://michaelmnorth.github.io/cindervow-showcase/trailer-2/"><img src="img/scenes/trailer-2.jpg" width="720" alt="Play Trailer 2: Ultimate Showcase"></a><br><a href="https://youtu.be/jpBbzIN9_I0">Watch on YouTube</a></p>
 
 ## In motion
 <table>

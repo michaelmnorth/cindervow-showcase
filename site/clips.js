@@ -118,7 +118,7 @@ window.CLIPS={
    "name": "Double Trouble",
    "src": "img/ultimates/josephine.webp",
    "kind": "wide",
-   "text": "Ultimate. Puppet strings make the enemies dance and take a bow. Then two helpers hop out of the lantern and let one rip."
+   "text": "Ultimate. Puppet strings make the enemies dance and take a bow. Then Avalon and Ansel hop out of the lantern and let one rip."
   }
  ],
  "adam": [
