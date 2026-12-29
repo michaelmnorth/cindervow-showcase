@@ -12,13 +12,13 @@ Cindervow is made with AI and free tools: Claude writes the code, free picture m
 | The drawings in between | [Wan 2.2](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B), a free model for motion |
 | Icons and paintings | [Qwen-Image](https://huggingface.co/Qwen/Qwen-Image-2512) |
 | Running these models | ComfyUI |
-| Cutting out, colors, edge light, weapons | our own Python scripts with Pillow, NumPy, OpenCV and SciPy |
+| Cutting out, colors, edge light, weapons, ink look | our own Python scripts with Pillow, NumPy, OpenCV and SciPy |
 | Enlarging painted places | Real-ESRGAN |
 
 ## The game
 | Part | Tool |
 |---|---|
-| Code | plain JavaScript in the browser, no game engine |
+| Code | plain JavaScript in the browser, no game engine. The tools around it are written in Python |
 | Picture and sound | the browser's own Canvas, WebGL and Web Audio |
 | Music | written as code, played by FluidSynth with the free FluidR3 instruments |
 | Sound effects | free samples from [Kenney](https://kenney.nl), plus sounds made in code |

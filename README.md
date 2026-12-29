@@ -79,5 +79,22 @@ Click a hero to see every move.
 
 [All 20 levels and the bosses](levels.md)
 
+## How we build it
+Cindervow has no ready-made game engine behind it. It is our own code, running in a normal browser, and it is made with AI and free tools.
+
+| Part | How it works |
+|---|---|
+| **Languages** | **JavaScript** for the game, with a little HTML and CSS for the page around it. **Python** for the art, music and film tools |
+| **Picture** | The browser's Canvas draws the scene in layers. Drawn moves are played from sheets of finished drawings. WebGL, which uses the graphics card, handles the world map and the moves that do not have their own drawings yet |
+| **Rules of the game** | The fight is calculated in 60 fixed steps a second, separate from the picture. The computer plays your three friends |
+| **Sound** | The browser's Web Audio. Music is written as code and played by FluidSynth with free instruments. Effects are free samples plus sounds made in code |
+| **Drawings** | A gray 3D figure sets the pose, the picture model Qwen-Image-Edit draws the hero, and the motion model Wan 2.2 draws the pictures in between |
+| **Finishing** | Our own Python scripts cut the hero out, match the colors, add the edge light and restore the ink look |
+| **Films** | The real game is filmed picture by picture in Chrome, then cut with Python and FFmpeg |
+| **Checks** | Test programs show every move of all ten heroes and play all 20 levels while pressing keys at random. A separate Claude watches new moves and films with fresh eyes |
+| **Working with Claude** | People decide what gets made and what is good enough. Claude writes the code, with one coordinator and separate threads for art, game, levels and films. They all follow the same rulebook |
+
+[Every tool in a list](tools.md)
+
 ---
 The game can't be played here yet; this page shows how it is coming along. All pictures belong to the makers of Cindervow, please ask before using them.
