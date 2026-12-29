@@ -70,6 +70,7 @@
     if (focus) b.focus();
   }
   function show(id, focus) {
+    if (id === 'ariel') id = 'arrielle'; // links from before her name was spelled right
     if (!order.includes(id)) id = order[0];
     if (id === hero) return;
     hero = id;

@@ -2,7 +2,7 @@
 
 [Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
-One big move per hero, all ten in the game. The clips of Michelangelo, Elder Gray Cat, Katie, Mattle, Josephine and Arielle are the newest. The others are early versions.
+One big move per hero, all ten in the game. The clips of Michelangelo, Elder Gray Cat, Katie, Mattle, Josephine and Arrielle are the newest. The others are early versions.
 
 <table>
 <tr>
@@ -19,7 +19,7 @@ One big move per hero, all ten in the game. The clips of Michelangelo, Elder Gra
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><a id="adam"></a><img src="img/ultimates/adam.webp" alt="High Five"><br><b>Adam: High Five</b><br>A sentry rebuilds itself as a giant golden glove. High five, down low, too slow.</td>
-<td align="center" valign="top" width="50%"><a id="ariel"></a><img src="img/ultimates/ariel.webp" alt="Case Closed"><br><b>Arielle: Case Closed</b><br>Arielle dances across her flying fans, and a stained glass window grows behind her. One snap of the fan, and it shatters.</td>
+<td align="center" valign="top" width="50%"><a id="arrielle"></a><a id="ariel"></a><img src="img/ultimates/arrielle.webp" alt="Case Closed"><br><b>Arrielle: Case Closed</b><br>Arrielle dances across her flying fans, and a stained glass window grows behind her. One snap of the fan, and it shatters.</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><a id="bernadette"></a><img src="img/moves/walk-bernadette.webp" height="170" alt="Bernadette"><br><i>Being redrawn</i><br><b>Bernadette: Table Flip</b><br>A chessboard rolls out under everyone. Piece by piece, check, and then the whole board gets flipped. Mate.</td>

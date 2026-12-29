@@ -132,27 +132,27 @@ window.CLIPS={
    "name": "High Five",
    "src": "img/ultimates/adam.webp",
    "kind": "wide",
-   "text": "Another ultimate. A sentry rebuilds itself as a giant golden glove. High five, down low, too slow."
+   "text": "Ultimate. A sentry rebuilds itself as a giant golden glove. High five, down low, too slow."
   }
  ],
- "ariel": [
+ "arrielle": [
   {
    "name": "Walk",
-   "src": "img/moves/walk-ariel.webp",
+   "src": "img/moves/walk-arrielle.webp",
    "kind": "tall",
    "text": ""
   },
   {
    "name": "Basic attack",
-   "src": "img/moves/slash-ariel.webp",
+   "src": "img/moves/slash-arrielle.webp",
    "kind": "wide",
    "text": "The basic attack on key 1: five attacks with both fans."
   },
   {
    "name": "Case Closed",
-   "src": "img/ultimates/ariel.webp",
+   "src": "img/ultimates/arrielle.webp",
    "kind": "wide",
-   "text": "Another ultimate. Arielle dances across her flying fans, and a stained glass window grows behind her. One snap of the fan, and it shatters."
+   "text": "Ultimate. Arrielle dances across her flying fans, and a stained glass window grows behind her. One snap of the fan, and it shatters."
   }
  ],
  "jason": [

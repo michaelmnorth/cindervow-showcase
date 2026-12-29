@@ -18,10 +18,10 @@ The first two clips are the newest. The others are early versions from 25 Decemb
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><img src="img/combos/josh-mattel.webp" alt="Elder Gray Cat and Mattle"><br><b>Elder Gray Cat + Mattle</b></td>
-<td align="center" valign="top" width="50%"><img src="img/combos/mattel-ariel.webp" alt="Mattle and Arielle"><br><b>Mattle + Arielle</b></td>
+<td align="center" valign="top" width="50%"><img src="img/combos/mattel-arrielle.webp" alt="Mattle and Arrielle"><br><b>Mattle + Arrielle</b></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><img src="img/combos/ryan-ariel.webp" alt="Ryan and Arielle"><br><b>Ryan + Arielle</b></td>
+<td align="center" valign="top" width="50%"><img src="img/combos/ryan-arrielle.webp" alt="Ryan and Arrielle"><br><b>Ryan + Arrielle</b></td>
 <td align="center" valign="top" width="50%"><img src="img/combos/bernadette-adam.webp" alt="Bernadette and Adam"><br><b>Bernadette + Adam</b></td>
 </tr>
 <tr>
@@ -130,18 +130,18 @@ Click a pair to open it.
 | Adam E | Michelangelo E | **Speed Reps** | Adam overclocks Michelangelo to double speed. Michelangelo overhead presses the whole pile and tosses it. |
 
 </details>
-<details><summary><b>Michelangelo + Arielle</b></summary>
+<details><summary><b>Michelangelo + Arrielle</b></summary>
 
 | Opens | Answers | Combo | What happens |
 |---|---|---|---|
-| Michelangelo Q | Arielle Q | **Glass Ceiling** | Michelangelo slams down and bounces the enemies into the air. Arielle slices straight through and snaps the fan shut. |
-| Michelangelo Q | Arielle E | **Airborne Waltz** | Michelangelo slams down and bounces the enemies into the air. Arielle spins through them in golden ribbon. |
-| Michelangelo E | Arielle Q | **Glass Javelin** | Michelangelo presses Arielle overhead like a barbell, then throws. Arielle slices straight through and snaps the fan shut. |
-| Michelangelo E | Arielle E | **Prima Ballerina** | Michelangelo presses Arielle overhead like a barbell, then throws. Arielle spins through them in golden ribbon. |
-| Arielle Q | Michelangelo Q | **Return to Sender** | Arielle cuts behind the enemies and bats one back to Michelangelo. Michelangelo comes down sword first. |
-| Arielle Q | Michelangelo E | **Caught and Pressed** | Arielle cuts behind the enemies and bats one back to Michelangelo. Michelangelo overhead presses the whole pile and tosses it. |
-| Arielle E | Michelangelo Q | **Wrecking Ball** | Arielle swings Michelangelo on a golden ribbon. Michelangelo comes down sword first. |
-| Arielle E | Michelangelo E | **Swing Set** | Arielle swings Michelangelo on a golden ribbon. Michelangelo overhead presses the whole pile and tosses it. |
+| Michelangelo Q | Arrielle Q | **Glass Ceiling** | Michelangelo slams down and bounces the enemies into the air. Arrielle slices straight through and snaps the fan shut. |
+| Michelangelo Q | Arrielle E | **Airborne Waltz** | Michelangelo slams down and bounces the enemies into the air. Arrielle spins through them in golden ribbon. |
+| Michelangelo E | Arrielle Q | **Glass Javelin** | Michelangelo presses Arrielle overhead like a barbell, then throws. Arrielle slices straight through and snaps the fan shut. |
+| Michelangelo E | Arrielle E | **Prima Ballerina** | Michelangelo presses Arrielle overhead like a barbell, then throws. Arrielle spins through them in golden ribbon. |
+| Arrielle Q | Michelangelo Q | **Return to Sender** | Arrielle cuts behind the enemies and bats one back to Michelangelo. Michelangelo comes down sword first. |
+| Arrielle Q | Michelangelo E | **Caught and Pressed** | Arrielle cuts behind the enemies and bats one back to Michelangelo. Michelangelo overhead presses the whole pile and tosses it. |
+| Arrielle E | Michelangelo Q | **Wrecking Ball** | Arrielle swings Michelangelo on a golden ribbon. Michelangelo comes down sword first. |
+| Arrielle E | Michelangelo E | **Swing Set** | Arrielle swings Michelangelo on a golden ribbon. Michelangelo overhead presses the whole pile and tosses it. |
 
 </details>
 <details><summary><b>Michelangelo + Jason</b></summary>
@@ -242,18 +242,18 @@ Click a pair to open it.
 | Adam E | Elder Gray Cat E | **Buffering** | Adam overclocks Elder Gray Cat to double speed. Elder Gray Cat drops the rune ring on their heads. |
 
 </details>
-<details><summary><b>Elder Gray Cat + Arielle</b></summary>
+<details><summary><b>Elder Gray Cat + Arrielle</b></summary>
 
 | Opens | Answers | Combo | What happens |
 |---|---|---|---|
-| Elder Gray Cat Q | Arielle Q | **Cut the Dice** | Elder Gray Cat rolls a giant d20 across the floor. Arielle slices straight through and snaps the fan shut. |
-| Elder Gray Cat Q | Arielle E | **Lucky Spin** | Elder Gray Cat rolls a giant d20 across the floor. Arielle spins through them in golden ribbon. |
-| Elder Gray Cat E | Arielle Q | **Still Life** | Elder Gray Cat freezes the enemies in a ring of runes. Arielle slices straight through and snaps the fan shut. |
-| Elder Gray Cat E | Arielle E | **Museum Piece** | Elder Gray Cat freezes the enemies in a ring of runes. Arielle spins through them in golden ribbon. |
-| Arielle Q | Elder Gray Cat Q | **Combo Breaker** | Arielle cuts behind the enemies and bats one back to Elder Gray Cat. Elder Gray Cat throws the d20 through them. |
-| Arielle Q | Elder Gray Cat E | **Stop Right There** | Arielle cuts behind the enemies and bats one back to Elder Gray Cat. Elder Gray Cat drops the rune ring on their heads. |
-| Arielle E | Elder Gray Cat Q | **Swing of Fate** | Arielle swings Elder Gray Cat on a golden ribbon. Elder Gray Cat throws the d20 through them. |
-| Arielle E | Elder Gray Cat E | **High Wire Act** | Arielle swings Elder Gray Cat on a golden ribbon. Elder Gray Cat drops the rune ring on their heads. |
+| Elder Gray Cat Q | Arrielle Q | **Cut the Dice** | Elder Gray Cat rolls a giant d20 across the floor. Arrielle slices straight through and snaps the fan shut. |
+| Elder Gray Cat Q | Arrielle E | **Lucky Spin** | Elder Gray Cat rolls a giant d20 across the floor. Arrielle spins through them in golden ribbon. |
+| Elder Gray Cat E | Arrielle Q | **Still Life** | Elder Gray Cat freezes the enemies in a ring of runes. Arrielle slices straight through and snaps the fan shut. |
+| Elder Gray Cat E | Arrielle E | **Museum Piece** | Elder Gray Cat freezes the enemies in a ring of runes. Arrielle spins through them in golden ribbon. |
+| Arrielle Q | Elder Gray Cat Q | **Combo Breaker** | Arrielle cuts behind the enemies and bats one back to Elder Gray Cat. Elder Gray Cat throws the d20 through them. |
+| Arrielle Q | Elder Gray Cat E | **Stop Right There** | Arrielle cuts behind the enemies and bats one back to Elder Gray Cat. Elder Gray Cat drops the rune ring on their heads. |
+| Arrielle E | Elder Gray Cat Q | **Swing of Fate** | Arrielle swings Elder Gray Cat on a golden ribbon. Elder Gray Cat throws the d20 through them. |
+| Arrielle E | Elder Gray Cat E | **High Wire Act** | Arrielle swings Elder Gray Cat on a golden ribbon. Elder Gray Cat drops the rune ring on their heads. |
 
 </details>
 <details><summary><b>Elder Gray Cat + Jason</b></summary>
@@ -340,18 +340,18 @@ Click a pair to open it.
 | Adam E | Katie E | **Abridged** | Adam overclocks Katie to double speed. Katie snaps a giant book shut on them. |
 
 </details>
-<details><summary><b>Katie + Arielle</b></summary>
+<details><summary><b>Katie + Arrielle</b></summary>
 
 | Opens | Answers | Combo | What happens |
 |---|---|---|---|
-| Katie Q | Arielle Q | **Cut Flowers** | Katie grows vines that tie the enemies up. Arielle slices straight through and snaps the fan shut. |
-| Katie Q | Arielle E | **Rose Gold** | Katie grows vines that tie the enemies up. Arielle spins through them in golden ribbon. |
-| Katie E | Arielle Q | **Paper Cut** | Katie opens a giant book that blows Arielle upward. Arielle slices straight through and snaps the fan shut. |
-| Katie E | Arielle E | **Gilded Edge** | Katie opens a giant book that blows Arielle upward. Arielle spins through them in golden ribbon. |
-| Arielle Q | Katie Q | **Flytrap** | Arielle cuts behind the enemies and bats one back to Katie. Katie makes the floor bloom under them. |
-| Arielle Q | Katie E | **Pressed Flowers** | Arielle cuts behind the enemies and bats one back to Katie. Katie snaps a giant book shut on them. |
-| Arielle E | Katie Q | **Jungle Vine** | Arielle swings Katie on a golden ribbon. Katie makes the floor bloom under them. |
-| Arielle E | Katie E | **Swinging Shut** | Arielle swings Katie on a golden ribbon. Katie snaps a giant book shut on them. |
+| Katie Q | Arrielle Q | **Cut Flowers** | Katie grows vines that tie the enemies up. Arrielle slices straight through and snaps the fan shut. |
+| Katie Q | Arrielle E | **Rose Gold** | Katie grows vines that tie the enemies up. Arrielle spins through them in golden ribbon. |
+| Katie E | Arrielle Q | **Paper Cut** | Katie opens a giant book that blows Arrielle upward. Arrielle slices straight through and snaps the fan shut. |
+| Katie E | Arrielle E | **Gilded Edge** | Katie opens a giant book that blows Arrielle upward. Arrielle spins through them in golden ribbon. |
+| Arrielle Q | Katie Q | **Flytrap** | Arrielle cuts behind the enemies and bats one back to Katie. Katie makes the floor bloom under them. |
+| Arrielle Q | Katie E | **Pressed Flowers** | Arrielle cuts behind the enemies and bats one back to Katie. Katie snaps a giant book shut on them. |
+| Arrielle E | Katie Q | **Jungle Vine** | Arrielle swings Katie on a golden ribbon. Katie makes the floor bloom under them. |
+| Arrielle E | Katie E | **Swinging Shut** | Arrielle swings Katie on a golden ribbon. Katie snaps a giant book shut on them. |
 
 </details>
 <details><summary><b>Katie + Jason</b></summary>
@@ -424,18 +424,18 @@ Click a pair to open it.
 | Adam E | Mattle E | **High Bandwidth** | Adam overclocks Mattle to double speed. Mattle broadcasts lightning through them. |
 
 </details>
-<details><summary><b>Mattle + Arielle</b></summary>
+<details><summary><b>Mattle + Arrielle</b></summary>
 
 | Opens | Answers | Combo | What happens |
 |---|---|---|---|
-| Mattle Q | Arielle Q | **Vault Cut** | Mattle plants the shield as a ramp for Arielle. Arielle slices straight through and snaps the fan shut. |
-| Mattle Q | Arielle E | **Balance Beam** | Mattle plants the shield as a ramp for Arielle. Arielle spins through them in golden ribbon. |
-| Mattle E | Arielle Q | **Stained Lightning** | Mattle lifts the enemies with static. Arielle slices straight through and snaps the fan shut. |
-| Mattle E | Arielle E | **Gold Contacts** | Mattle lifts the enemies with static. Arielle spins through them in golden ribbon. |
-| Arielle Q | Mattle Q | **Off the Wall** | Arielle cuts behind the enemies and bats one back to Mattle. Mattle grounds the shield and shocks them all. |
-| Arielle Q | Mattle E | **Bug Zapper** | Arielle cuts behind the enemies and bats one back to Mattle. Mattle broadcasts lightning through them. |
-| Arielle E | Mattle Q | **Pendulum** | Arielle swings Mattle on a golden ribbon. Mattle grounds the shield and shocks them all. |
-| Arielle E | Mattle E | **Power Line** | Arielle swings Mattle on a golden ribbon. Mattle broadcasts lightning through them. |
+| Mattle Q | Arrielle Q | **Vault Cut** | Mattle plants the shield as a ramp for Arrielle. Arrielle slices straight through and snaps the fan shut. |
+| Mattle Q | Arrielle E | **Balance Beam** | Mattle plants the shield as a ramp for Arrielle. Arrielle spins through them in golden ribbon. |
+| Mattle E | Arrielle Q | **Stained Lightning** | Mattle lifts the enemies with static. Arrielle slices straight through and snaps the fan shut. |
+| Mattle E | Arrielle E | **Gold Contacts** | Mattle lifts the enemies with static. Arrielle spins through them in golden ribbon. |
+| Arrielle Q | Mattle Q | **Off the Wall** | Arrielle cuts behind the enemies and bats one back to Mattle. Mattle grounds the shield and shocks them all. |
+| Arrielle Q | Mattle E | **Bug Zapper** | Arrielle cuts behind the enemies and bats one back to Mattle. Mattle broadcasts lightning through them. |
+| Arrielle E | Mattle Q | **Pendulum** | Arrielle swings Mattle on a golden ribbon. Mattle grounds the shield and shocks them all. |
+| Arrielle E | Mattle E | **Power Line** | Arrielle swings Mattle on a golden ribbon. Mattle broadcasts lightning through them. |
 
 </details>
 <details><summary><b>Mattle + Jason</b></summary>
@@ -494,18 +494,18 @@ Click a pair to open it.
 | Adam E | Ryan E | **Double Kick** | Adam overclocks Ryan to double speed. Ryan kicks the bass drum into them. |
 
 </details>
-<details><summary><b>Ryan + Arielle</b></summary>
+<details><summary><b>Ryan + Arrielle</b></summary>
 
 | Opens | Answers | Combo | What happens |
 |---|---|---|---|
-| Ryan Q | Arielle Q | **Glass Cymbal** | Ryan pins the enemies with a giant drumstick. Arielle slices straight through and snaps the fan shut. |
-| Ryan Q | Arielle E | **Waltz Time** | Ryan pins the enemies with a giant drumstick. Arielle spins through them in golden ribbon. |
-| Ryan E | Arielle Q | **Broken Beat** | Ryan kicks the drum toward Arielle. Arielle slices straight through and snaps the fan shut. |
-| Ryan E | Arielle E | **Music Box** | Ryan kicks the drum toward Arielle. Arielle spins through them in golden ribbon. |
-| Arielle Q | Ryan Q | **Shot Through** | Arielle cuts behind the enemies and bats one back to Ryan. Ryan fires a giant drumstick through them. |
-| Arielle Q | Ryan E | **Volley Kick** | Arielle cuts behind the enemies and bats one back to Ryan. Ryan kicks the bass drum into them. |
-| Arielle E | Ryan Q | **Swing Beat** | Arielle swings Ryan on a golden ribbon. Ryan fires a giant drumstick through them. |
-| Arielle E | Ryan E | **Swing Kick** | Arielle swings Ryan on a golden ribbon. Ryan kicks the bass drum into them. |
+| Ryan Q | Arrielle Q | **Glass Cymbal** | Ryan pins the enemies with a giant drumstick. Arrielle slices straight through and snaps the fan shut. |
+| Ryan Q | Arrielle E | **Waltz Time** | Ryan pins the enemies with a giant drumstick. Arrielle spins through them in golden ribbon. |
+| Ryan E | Arrielle Q | **Broken Beat** | Ryan kicks the drum toward Arrielle. Arrielle slices straight through and snaps the fan shut. |
+| Ryan E | Arrielle E | **Music Box** | Ryan kicks the drum toward Arrielle. Arrielle spins through them in golden ribbon. |
+| Arrielle Q | Ryan Q | **Shot Through** | Arrielle cuts behind the enemies and bats one back to Ryan. Ryan fires a giant drumstick through them. |
+| Arrielle Q | Ryan E | **Volley Kick** | Arrielle cuts behind the enemies and bats one back to Ryan. Ryan kicks the bass drum into them. |
+| Arrielle E | Ryan Q | **Swing Beat** | Arrielle swings Ryan on a golden ribbon. Ryan fires a giant drumstick through them. |
+| Arrielle E | Ryan E | **Swing Kick** | Arrielle swings Ryan on a golden ribbon. Ryan kicks the bass drum into them. |
 
 </details>
 <details><summary><b>Ryan + Jason</b></summary>
@@ -550,18 +550,18 @@ Click a pair to open it.
 | Adam E | Bernadette E | **Speed Chess** | Adam overclocks Bernadette to double speed. Bernadette drops a giant rook on them. |
 
 </details>
-<details><summary><b>Bernadette + Arielle</b></summary>
+<details><summary><b>Bernadette + Arrielle</b></summary>
 
 | Opens | Answers | Combo | What happens |
 |---|---|---|---|
-| Bernadette Q | Arielle Q | **Shattered Ranks** | Bernadette calls in two spare copies of Arielle. Arielle slices straight through and snaps the fan shut. |
-| Bernadette Q | Arielle E | **Honor Guard** | Bernadette calls in two spare copies of Arielle. Arielle spins through them in golden ribbon. |
-| Bernadette E | Arielle Q | **Glass Bishop** | Bernadette swaps places with Arielle, like castling in chess. Arielle slices straight through and snaps the fan shut. |
-| Bernadette E | Arielle E | **Golden Promotion** | Bernadette swaps places with Arielle, like castling in chess. Arielle spins through them in golden ribbon. |
-| Arielle Q | Bernadette Q | **Fastball** | Arielle cuts behind the enemies and bats one back to Bernadette. Bernadette hits them out of the park with the mace. |
-| Arielle Q | Bernadette E | **Discovered Check** | Arielle cuts behind the enemies and bats one back to Bernadette. Bernadette drops a giant rook on them. |
-| Arielle E | Bernadette Q | **Swing for the Fences** | Arielle swings Bernadette on a golden ribbon. Bernadette hits them out of the park with the mace. |
-| Arielle E | Bernadette E | **Drawbridge** | Arielle swings Bernadette on a golden ribbon. Bernadette drops a giant rook on them. |
+| Bernadette Q | Arrielle Q | **Shattered Ranks** | Bernadette calls in two spare copies of Arrielle. Arrielle slices straight through and snaps the fan shut. |
+| Bernadette Q | Arrielle E | **Honor Guard** | Bernadette calls in two spare copies of Arrielle. Arrielle spins through them in golden ribbon. |
+| Bernadette E | Arrielle Q | **Glass Bishop** | Bernadette swaps places with Arrielle, like castling in chess. Arrielle slices straight through and snaps the fan shut. |
+| Bernadette E | Arrielle E | **Golden Promotion** | Bernadette swaps places with Arrielle, like castling in chess. Arrielle spins through them in golden ribbon. |
+| Arrielle Q | Bernadette Q | **Fastball** | Arrielle cuts behind the enemies and bats one back to Bernadette. Bernadette hits them out of the park with the mace. |
+| Arrielle Q | Bernadette E | **Discovered Check** | Arrielle cuts behind the enemies and bats one back to Bernadette. Bernadette drops a giant rook on them. |
+| Arrielle E | Bernadette Q | **Swing for the Fences** | Arrielle swings Bernadette on a golden ribbon. Bernadette hits them out of the park with the mace. |
+| Arrielle E | Bernadette E | **Drawbridge** | Arrielle swings Bernadette on a golden ribbon. Bernadette drops a giant rook on them. |
 
 </details>
 <details><summary><b>Bernadette + Jason</b></summary>
@@ -592,18 +592,18 @@ Click a pair to open it.
 | Adam E | Josephine E | **Rocket Fuel** | Adam overclocks Josephine to double speed. Josephine has the helpers clear the room, cloud and all. |
 
 </details>
-<details><summary><b>Josephine + Arielle</b></summary>
+<details><summary><b>Josephine + Arrielle</b></summary>
 
 | Opens | Answers | Combo | What happens |
 |---|---|---|---|
-| Josephine Q | Arielle Q | **Skylight** | Josephine drops the enemies through a trapdoor, and they fall from the ceiling. Arielle slices straight through and snaps the fan shut. |
-| Josephine Q | Arielle E | **Chandelier** | Josephine drops the enemies through a trapdoor, and they fall from the ceiling. Arielle spins through them in golden ribbon. |
-| Josephine E | Arielle Q | **Cut the String** | Josephine sends the helpers to tie the enemies together. Arielle slices straight through and snaps the fan shut. |
-| Josephine E | Arielle E | **Maypole** | Josephine sends the helpers to tie the enemies together. Arielle spins through them in golden ribbon. |
-| Arielle Q | Josephine Q | **Exit Stage Left** | Arielle cuts behind the enemies and bats one back to Josephine. Josephine opens a trapdoor right under them. |
-| Arielle Q | Josephine E | **Hot Potato** | Arielle cuts behind the enemies and bats one back to Josephine. Josephine has the helpers clear the room, cloud and all. |
-| Arielle E | Josephine Q | **Safety Net** | Arielle swings Josephine on a golden ribbon. Josephine opens a trapdoor right under them. |
-| Arielle E | Josephine E | **Monkey Bars** | Arielle swings Josephine on a golden ribbon. Josephine has the helpers clear the room, cloud and all. |
+| Josephine Q | Arrielle Q | **Skylight** | Josephine drops the enemies through a trapdoor, and they fall from the ceiling. Arrielle slices straight through and snaps the fan shut. |
+| Josephine Q | Arrielle E | **Chandelier** | Josephine drops the enemies through a trapdoor, and they fall from the ceiling. Arrielle spins through them in golden ribbon. |
+| Josephine E | Arrielle Q | **Cut the String** | Josephine sends the helpers to tie the enemies together. Arrielle slices straight through and snaps the fan shut. |
+| Josephine E | Arrielle E | **Maypole** | Josephine sends the helpers to tie the enemies together. Arrielle spins through them in golden ribbon. |
+| Arrielle Q | Josephine Q | **Exit Stage Left** | Arrielle cuts behind the enemies and bats one back to Josephine. Josephine opens a trapdoor right under them. |
+| Arrielle Q | Josephine E | **Hot Potato** | Arrielle cuts behind the enemies and bats one back to Josephine. Josephine has the helpers clear the room, cloud and all. |
+| Arrielle E | Josephine Q | **Safety Net** | Arrielle swings Josephine on a golden ribbon. Josephine opens a trapdoor right under them. |
+| Arrielle E | Josephine E | **Monkey Bars** | Arrielle swings Josephine on a golden ribbon. Josephine has the helpers clear the room, cloud and all. |
 
 </details>
 <details><summary><b>Josephine + Jason</b></summary>
@@ -620,18 +620,18 @@ Click a pair to open it.
 | Jason E | Josephine E | **Family Band** | Jason gets the crowd to carry Josephine. Josephine has the helpers clear the room, cloud and all. |
 
 </details>
-<details><summary><b>Adam + Arielle</b></summary>
+<details><summary><b>Adam + Arrielle</b></summary>
 
 | Opens | Answers | Combo | What happens |
 |---|---|---|---|
-| Adam Q | Arielle Q | **Glass Cannon** | Adam loads Arielle into a cannon. Arielle slices straight through and snaps the fan shut. |
-| Adam Q | Arielle E | **Golden Bullet** | Adam loads Arielle into a cannon. Arielle spins through them in golden ribbon. |
-| Adam E | Arielle Q | **Thousand Cuts** | Adam overclocks Arielle to double speed. Arielle slices straight through and snaps the fan shut. |
-| Adam E | Arielle E | **Quickstep** | Adam overclocks Arielle to double speed. Arielle spins through them in golden ribbon. |
-| Arielle Q | Adam Q | **Incoming** | Arielle cuts behind the enemies and bats one back to Adam. Adam pops up a sentry and lets it rip. |
-| Arielle Q | Adam E | **Stiff Arm** | Arielle cuts behind the enemies and bats one back to Adam. Adam lands an overcharged gauntlet punch. |
-| Arielle E | Adam Q | **Swing Shift** | Arielle swings Adam on a golden ribbon. Adam pops up a sentry and lets it rip. |
-| Arielle E | Adam E | **Slingshot** | Arielle swings Adam on a golden ribbon. Adam lands an overcharged gauntlet punch. |
+| Adam Q | Arrielle Q | **Glass Cannon** | Adam loads Arrielle into a cannon. Arrielle slices straight through and snaps the fan shut. |
+| Adam Q | Arrielle E | **Golden Bullet** | Adam loads Arrielle into a cannon. Arrielle spins through them in golden ribbon. |
+| Adam E | Arrielle Q | **Thousand Cuts** | Adam overclocks Arrielle to double speed. Arrielle slices straight through and snaps the fan shut. |
+| Adam E | Arrielle E | **Quickstep** | Adam overclocks Arrielle to double speed. Arrielle spins through them in golden ribbon. |
+| Arrielle Q | Adam Q | **Incoming** | Arrielle cuts behind the enemies and bats one back to Adam. Adam pops up a sentry and lets it rip. |
+| Arrielle Q | Adam E | **Stiff Arm** | Arrielle cuts behind the enemies and bats one back to Adam. Adam lands an overcharged gauntlet punch. |
+| Arrielle E | Adam Q | **Swing Shift** | Arrielle swings Adam on a golden ribbon. Adam pops up a sentry and lets it rip. |
+| Arrielle E | Adam E | **Slingshot** | Arrielle swings Adam on a golden ribbon. Adam lands an overcharged gauntlet punch. |
 
 </details>
 <details><summary><b>Adam + Jason</b></summary>
@@ -648,17 +648,17 @@ Click a pair to open it.
 | Jason E | Adam E | **Light Show** | Jason gets the crowd to carry Adam. Adam lands an overcharged gauntlet punch. |
 
 </details>
-<details><summary><b>Arielle + Jason</b></summary>
+<details><summary><b>Arrielle + Jason</b></summary>
 
 | Opens | Answers | Combo | What happens |
 |---|---|---|---|
-| Arielle Q | Jason Q | **Guitar Tennis** | Arielle cuts behind the enemies and bats one back to Jason. Jason smashes the guitar on them. |
-| Arielle Q | Jason E | **Feedback Loop** | Arielle cuts behind the enemies and bats one back to Jason. Jason plays the note that knocks them flat. |
-| Arielle E | Jason Q | **Big Band Swing** | Arielle swings Jason on a golden ribbon. Jason smashes the guitar on them. |
-| Arielle E | Jason E | **Golden Record** | Arielle swings Jason on a golden ribbon. Jason plays the note that knocks them flat. |
-| Jason Q | Arielle Q | **Disco Ball** | Jason whips the enemies into a circle pit. Arielle slices straight through and snaps the fan shut. |
-| Jason Q | Arielle E | **Merry-Go-Round** | Jason whips the enemies into a circle pit. Arielle spins through them in golden ribbon. |
-| Jason E | Arielle Q | **Curtain Call** | Jason gets the crowd to carry Arielle. Arielle slices straight through and snaps the fan shut. |
-| Jason E | Arielle E | **Prima Donna** | Jason gets the crowd to carry Arielle. Arielle spins through them in golden ribbon. |
+| Arrielle Q | Jason Q | **Guitar Tennis** | Arrielle cuts behind the enemies and bats one back to Jason. Jason smashes the guitar on them. |
+| Arrielle Q | Jason E | **Feedback Loop** | Arrielle cuts behind the enemies and bats one back to Jason. Jason plays the note that knocks them flat. |
+| Arrielle E | Jason Q | **Big Band Swing** | Arrielle swings Jason on a golden ribbon. Jason smashes the guitar on them. |
+| Arrielle E | Jason E | **Golden Record** | Arrielle swings Jason on a golden ribbon. Jason plays the note that knocks them flat. |
+| Jason Q | Arrielle Q | **Disco Ball** | Jason whips the enemies into a circle pit. Arrielle slices straight through and snaps the fan shut. |
+| Jason Q | Arrielle E | **Merry-Go-Round** | Jason whips the enemies into a circle pit. Arrielle spins through them in golden ribbon. |
+| Jason E | Arrielle Q | **Curtain Call** | Jason gets the crowd to carry Arrielle. Arrielle slices straight through and snaps the fan shut. |
+| Jason E | Arrielle E | **Prima Donna** | Jason gets the crowd to carry Arrielle. Arrielle spins through them in golden ribbon. |
 
 </details>

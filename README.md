@@ -35,7 +35,7 @@ It's still being made. [See what's done and what's next](progress.md).
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><img src="img/ultimates/katie.webp" alt="Overdue"><br>Katie's ultimate: Overdue</td>
-<td align="center" valign="top" width="50%"><img src="img/ultimates/ariel.webp" alt="Case Closed"><br>Arielle's ultimate: Case Closed</td>
+<td align="center" valign="top" width="50%"><img src="img/ultimates/arrielle.webp" alt="Case Closed"><br>Arrielle's ultimate: Case Closed</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%"><img src="img/ultimates/mattel.webp" alt="The Next Level of Calves"><br>Mattle's ultimate: The Next Level of Calves</td>
@@ -56,7 +56,7 @@ It's still being made. [See what's done and what's next](progress.md).
 <td align="center" valign="top" width="20%"><a href="heroes.md#bernadette"><img src="img/moves/walk-bernadette.webp" height="150" alt="Bernadette walking"></a><br><b>Bernadette</b><br>Cinder Marshal</td>
 <td align="center" valign="top" width="20%"><a href="heroes.md#josephine"><img src="img/moves/walk-josephine.webp" height="150" alt="Josephine walking"></a><br><b>Josephine</b><br>Lantern Witch</td>
 <td align="center" valign="top" width="20%"><a href="heroes.md#adam"><img src="img/moves/walk-adam.webp" height="150" alt="Adam walking"></a><br><b>Adam</b><br>Rune Engineer</td>
-<td align="center" valign="top" width="20%"><a href="heroes.md#ariel"><img src="img/moves/walk-ariel.webp" height="150" alt="Arielle walking"></a><br><b>Arielle</b><br>Glass Dancer</td>
+<td align="center" valign="top" width="20%"><a href="heroes.md#arrielle"><img src="img/moves/walk-arrielle.webp" height="150" alt="Arrielle walking"></a><br><b>Arrielle</b><br>Glass Dancer</td>
 <td align="center" valign="top" width="20%"><a href="heroes.md#jason"><img src="img/moves/walk-jason.webp" height="150" alt="Jason walking"></a><br><b>Jason</b><br>Gravesong Bard</td>
 </tr>
 </table>

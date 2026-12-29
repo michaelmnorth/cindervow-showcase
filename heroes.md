@@ -78,15 +78,15 @@
 
 [Ultimate: High Five](ultimates.md#adam)
 
-<a id="ariel"></a>
-## Arielle, Glass Dancer
+<a id="arrielle"></a><a id="ariel"></a>
+## Arrielle, Glass Dancer
 **Rogue.** Strong: builds Shards fast, hits from behind, big finishers. Weak: low health; finishers need Shards.
 
-![All moves of Arielle](img/heroes/ariel.jpg)
+![All moves of Arrielle](img/heroes/arrielle.jpg)
 
-<img src="img/moves/slash-ariel.webp" height="300" alt="The basic attack on key 1: five attacks with both fans"><br>The basic attack on key 1: five attacks with both fans.
+<img src="img/moves/slash-arrielle.webp" height="300" alt="The basic attack on key 1: five attacks with both fans"><br>The basic attack on key 1: five attacks with both fans.
 
-[Ultimate: Case Closed](ultimates.md#ariel)
+[Ultimate: Case Closed](ultimates.md#arrielle)
 
 <a id="jason"></a>
 ## Jason, Gravesong Bard

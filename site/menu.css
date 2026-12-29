@@ -142,7 +142,7 @@ html.ink .select .card[data-id="ryan"] .ph{background-position:-384px 0px}
 html.ink .select .card[data-id="bernadette"] .ph{background-position:0px -96px}
 html.ink .select .card[data-id="josephine"] .ph{background-position:-96px -96px}
 html.ink .select .card[data-id="adam"] .ph{background-position:-192px -96px}
-html.ink .select .card[data-id="ariel"] .ph{background-position:-288px -96px}
+html.ink .select .card[data-id="arrielle"] .ph{background-position:-288px -96px}
 html.ink .select .card[data-id="jason"] .ph{background-position:-384px -96px}
 html.ink .select .card b{position:absolute;left:0;right:0;bottom:1px;max-width:none;font:400 12.5px/1.1 var(--fd);letter-spacing:.03em;color:#f4efe2;text-align:center;text-shadow:0 0 3px #000,0 0 3px #000,0 1px 5px #000;padding:14px 2px 3px;background:linear-gradient(transparent,rgba(4,3,9,.92) 55%);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html.ink .select .card i{display:none}
@@ -163,7 +163,7 @@ html.ink .select .live.f-ryan{background-position:-1552px 0px}
 html.ink .select .live.f-bernadette{background-position:0px -424px}
 html.ink .select .live.f-josephine{background-position:-388px -424px}
 html.ink .select .live.f-adam{background-position:-776px -424px}
-html.ink .select .live.f-ariel{background-position:-1164px -424px}
+html.ink .select .live.f-arrielle{background-position:-1164px -424px}
 html.ink .select .live.f-jason{background-position:-1552px -424px}
 html.ink .select .who:has(.live){width:334px}
 html.ink .select .live~.nm{top:344px}
@@ -180,7 +180,7 @@ html.ink .select .card[data-id="ryan"] .ph{background-image:url(faces.webp)}
 html.ink .select .card[data-id="bernadette"] .ph{background-image:url(faces.webp)}
 html.ink .select .card[data-id="josephine"] .ph{background-image:url(faces.webp)}
 html.ink .select .card[data-id="adam"] .ph{background-image:url(faces.webp)}
-html.ink .select .card[data-id="ariel"] .ph{background-image:url(faces.webp)}
+html.ink .select .card[data-id="arrielle"] .ph{background-image:url(faces.webp)}
 html.ink .select .card[data-id="jason"] .ph{background-image:url(faces.webp)}
 html.ink .select .nm{position:absolute;left:14px;right:0;top:306px;height:62px;text-shadow:0 0 6px #000,0 0 6px #000,0 2px 0 #000}
 html.ink .select .nm::before{content:"";position:absolute;left:-40px;right:-20px;top:-30px;bottom:-6px;z-index:-1;background:radial-gradient(ellipse at 45% 62%,rgba(6,5,13,.95) 35%,rgba(6,5,13,0) 72%)}

@@ -39,7 +39,7 @@ html.ink.phone #screen .select .nm::before,html.ink.phone #screen .select .wt::b
 html.ink.phone #screen .select .wt{background:none}
 html.ink.phone #screen .select .live{left:-12px;top:-8px;width:calc(43% + 14px);height:auto;aspect-ratio:388/424;margin:0;background-size:500% 200%}
 html.ink.phone #screen .select .live.f-michelangelo{background-position:0 0}html.ink.phone #screen .select .live.f-josh{background-position:25% 0}html.ink.phone #screen .select .live.f-mattel{background-position:50% 0}html.ink.phone #screen .select .live.f-katie{background-position:75% 0}html.ink.phone #screen .select .live.f-ryan{background-position:100% 0}
-html.ink.phone #screen .select .live.f-bernadette{background-position:0 100%}html.ink.phone #screen .select .live.f-josephine{background-position:25% 100%}html.ink.phone #screen .select .live.f-adam{background-position:50% 100%}html.ink.phone #screen .select .live.f-ariel{background-position:75% 100%}html.ink.phone #screen .select .live.f-jason{background-position:100% 100%}
+html.ink.phone #screen .select .live.f-bernadette{background-position:0 100%}html.ink.phone #screen .select .live.f-josephine{background-position:25% 100%}html.ink.phone #screen .select .live.f-adam{background-position:50% 100%}html.ink.phone #screen .select .live.f-arrielle{background-position:75% 100%}html.ink.phone #screen .select .live.f-jason{background-position:100% 100%}
 html.ink.phone #screen .select .nm{position:static;height:auto;margin:0;text-align:left}
 html.ink.phone #screen .select .nm h3{font-size:24px;line-height:28px;height:28px;margin:0}
 html.ink.phone #screen .select .nm .job{font-size:13.5px;line-height:1.2;height:auto;white-space:normal;letter-spacing:.04em;margin:1px 0 5px}
