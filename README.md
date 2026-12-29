@@ -26,12 +26,16 @@ It's still being made. [See what's done and what's next](progress.md).
 ## In motion
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><img src="img/ultimates/michelangelo.webp" alt="The barbell throw"><br>Michelangelo's ultimate</td>
-<td align="center" valign="top" width="50%"><img src="img/ultimates/josh.webp" alt="Call of the Graybeard"><br>Elder Gray Cat's ultimate</td>
+<td align="center" valign="top" width="50%"><img src="img/ultimates/michelangelo.webp" alt="Light Weight"><br>Michelangelo's ultimate: Light Weight</td>
+<td align="center" valign="top" width="50%"><img src="img/ultimates/josh.webp" alt="Call of the Graybeard"><br>Elder Gray Cat's ultimate: Call of the Graybeard</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><img src="img/ultimates/mattel.webp" alt="The Next Level of Calves"><br>Mattle's ultimate</td>
-<td align="center" valign="top" width="50%"><img src="img/ultimates/josephine.webp" alt="Double Trouble"><br>Josephine's ultimate</td>
+<td align="center" valign="top" width="50%"><img src="img/ultimates/katie.webp" alt="Overdue"><br>Katie's ultimate: Overdue</td>
+<td align="center" valign="top" width="50%"><img src="img/ultimates/ariel.webp" alt="Case Closed"><br>Arielle's ultimate: Case Closed</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><img src="img/ultimates/mattel.webp" alt="The Next Level of Calves"><br>Mattle's ultimate: The Next Level of Calves</td>
+<td align="center" valign="top" width="50%"><img src="img/ultimates/josephine.webp" alt="Double Trouble"><br>Josephine's ultimate: Double Trouble</td>
 </tr>
 </table>
 
@@ -68,31 +72,33 @@ Click a hero to see every move.
 ## A look inside
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><img src="img/scenes/ash-colossus.jpg" alt="The Ash Colossus"><br>The Ash Colossus</td>
-<td align="center" valign="top" width="50%"><img src="img/scenes/steering-fall.jpg" alt="The steering fall"><br>The steering fall</td>
+<td align="center" valign="top" width="50%"><img src="img/scenes/tavern-fight.webp" alt="The fight in the tavern"><br>The fight in the tavern</td>
+<td align="center" valign="top" width="50%"><img src="img/scenes/up-the-wall.webp" alt="Up the Wall"><br>Up the Wall</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><img src="img/scenes/kings-board.jpg" alt="The King's Board"><br>The King's Board</td>
-<td align="center" valign="top" width="50%"><img src="img/scenes/dark-bridge.jpg" alt="The Dark Bridge"><br>The Dark Bridge</td>
+<td align="center" valign="top" width="50%"><img src="img/scenes/steering-fall.webp" alt="The steering fall"><br>The steering fall</td>
+<td align="center" valign="top" width="50%"><img src="img/scenes/kings-board.webp" alt="The King's Board"><br>The King's Board</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><img src="img/scenes/dark-bridge.webp" alt="The Dark Bridge"><br>The Dark Bridge</td>
+<td align="center" valign="top" width="50%"><img src="img/scenes/ash-colossus.webp" alt="The Ash Colossus"><br>The Ash Colossus</td>
 </tr>
 </table>
 
 [All 20 levels and the bosses](levels.md)
 
 ## How we build it
-Cindervow has no ready-made game engine behind it. It is our own code, running in a normal browser, and it is made with AI and free tools.
+We make Cindervow together with Claude, and it runs right in the browser.
 
-| Part | How it works |
-|---|---|
-| **Languages** | **JavaScript** for the game, with a little HTML and CSS for the page around it. **Python** for the art, music and film tools |
-| **Picture** | The browser's Canvas draws the scene in layers. Drawn moves are played from sheets of finished drawings. WebGL, which uses the graphics card, handles the world map and the moves that do not have their own drawings yet |
-| **Rules of the game** | The fight is calculated in 60 fixed steps a second, separate from the picture. The computer plays your three friends |
-| **Sound** | The browser's Web Audio. Music is written as code and played by FluidSynth with free instruments. Effects are free samples plus sounds made in code |
-| **Drawings** | A gray 3D figure sets the pose, the picture model Qwen-Image-Edit draws the hero, and the motion model Wan 2.2 draws the pictures in between |
-| **Finishing** | Our own Python scripts cut the hero out, match the colors, add the edge light and restore the ink look |
-| **Films** | The real game is filmed picture by picture in Chrome, then cut with Python and FFmpeg |
-| **Checks** | Test programs show every move of all ten heroes and play all 20 levels while pressing keys at random. A separate Claude watches new moves and films with fresh eyes |
-| **Working with Claude** | People decide what gets made and what is good enough. Claude writes the code, with one coordinator and separate threads for art, game, levels and films. They all follow the same rulebook |
+- **Code:** JavaScript for the game, HTML and CSS for the page, Python for the art, music and film tools
+- **Graphics:** Canvas and WebGL. The heroes' drawn moves play from sheets of finished drawings
+- **Fights:** 60 steps a second, with the computer playing the other three heroes
+- **Drawings:** a simple 3D figure for the pose, Qwen-Image-Edit for the key drawings and Wan 2.2 for the motion in between, all in ComfyUI
+- **Finishing:** Python scripts for the cutouts, colors, edge light, weapons and ink look
+- **Music and sound:** music written in Python and played with FluidSynth, sound effects from Kenney's free packs, Web Audio in the game
+- **Trailers:** filmed straight from the game with Chrome and Puppeteer, cut with Python and FFmpeg
+- **Testing:** bots play all 20 levels and mash random keys, and a second Claude reviews new moves and films
+- **Teamwork:** we come up with the heroes, jokes and moves, play it, and decide what stays. Claude writes the code, with one coordinator and separate threads for art, game, levels and films. One rulebook keeps everyone on the same page
 
 [Every tool in a list](tools.md)
 

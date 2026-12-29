@@ -22,7 +22,7 @@ window.CLIPS={
    "name": "Light Weight",
    "src": "img/ultimates/michelangelo.webp",
    "kind": "wide",
-   "text": "Ultimate. The sword comes apart and becomes a loaded barbell. Finger twirl, throw, and it lands back in the hand as a sword."
+   "text": "Ultimate. The sword flies up, comes apart and turns into a loaded barbell. One throw flattens the enemies, and it lands back in the hand as a sword."
   }
  ],
  "josh": [
@@ -45,6 +45,12 @@ window.CLIPS={
    "src": "img/moves/walk-katie.webp",
    "kind": "tall",
    "text": ""
+  },
+  {
+   "name": "Overdue",
+   "src": "img/ultimates/katie.webp",
+   "kind": "wide",
+   "text": "Ultimate. The living book opens under the enemies and slams shut, and Katie shushes the noise inside. When it opens again, they are pressed flowers."
   }
  ],
  "mattel": [
@@ -146,7 +152,7 @@ window.CLIPS={
    "name": "Case Closed",
    "src": "img/ultimates/ariel.webp",
    "kind": "wide",
-   "text": "Another ultimate. Four fans become stepping stones. One cut behind each pirouette, and they all land when the fan snaps shut."
+   "text": "Another ultimate. Arielle dances across her flying fans, and a stained glass window grows behind her. One snap of the fan, and it shatters."
   }
  ],
  "jason": [
