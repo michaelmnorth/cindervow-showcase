@@ -1,6 +1,6 @@
 # How it is made
 
-[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Art](art.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
+[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Art](art.md) · [Before and after](before-after.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
 Cindervow is made with AI and free tools: Claude writes the code, free picture models draw, and Python scripts finish every drawing.
 

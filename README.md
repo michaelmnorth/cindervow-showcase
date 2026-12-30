@@ -6,6 +6,7 @@
 <a href="heroes.md"><b>Heroes and moves</b></a> ·
 <a href="ultimates.md"><b>Ultimates</b></a> ·
 <a href="art.md"><b>Art</b></a> ·
+<a href="before-after.md"><b>Before and after</b></a> ·
 <a href="combos.md"><b>360 combos</b></a> ·
 <a href="levels.md"><b>Levels and bosses</b></a> ·
 <a href="progress.md"><b>Progress</b></a> ·
@@ -67,7 +68,15 @@ Click a hero to see every move.
 ## The art
 <a href="art.md"><img src="img/art/row.webp" width="100%" alt="Michelangelo in six styles, from pixels to Midnight ink"></a>
 
-Michelangelo in six styles, from the first pixels to the ink look of today. [See the styles, the ultimate drawings and the newest poses](art.md)
+Michelangelo in six styles, from the first pixels to the ink look of today. 
+
+**[Click here to see the previous arts and styles](art.md)**
+
+<a href="before-after.md"><img src="img/before-after/ult-katie.webp" width="100%" alt="Katie's ultimate, before and now"></a>
+
+Katie's ultimate, before on the left and now on the right.
+
+**[Click here to see every before and after](before-after.md)**
 
 ## How it plays
 | Key | What it does |

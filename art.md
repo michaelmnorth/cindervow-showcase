@@ -1,10 +1,10 @@
 # The art of Cindervow
 
-[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Art](art.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
+[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Art](art.md) · [Before and after](before-after.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
 Everything here is a selection: how the look was found, drawings from the ten ultimates, and the newest poses.
 
-[Styles](#styles) · [Ultimate drawings](#ultimates) · [New poses](#poses)
+[Styles](#styles) · [Ultimate drawings](#ultimates) · [New poses](#poses) · [Before and after](before-after.md)
 
 <a id="styles"></a>
 ## From pixels to Midnight ink
