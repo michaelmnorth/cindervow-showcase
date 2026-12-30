@@ -1,6 +1,6 @@
 # Progress
 
-[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
+[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Art](art.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
 The newest build is **218**. Updated 28 December 2026.
 

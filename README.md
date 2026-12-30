@@ -5,6 +5,7 @@
 <p align="center">
 <a href="heroes.md"><b>Heroes and moves</b></a> ·
 <a href="ultimates.md"><b>Ultimates</b></a> ·
+<a href="art.md"><b>Art</b></a> ·
 <a href="combos.md"><b>360 combos</b></a> ·
 <a href="levels.md"><b>Levels and bosses</b></a> ·
 <a href="progress.md"><b>Progress</b></a> ·
@@ -62,6 +63,11 @@ It's still being made. [See what's done and what's next](progress.md).
 </table>
 
 Click a hero to see every move.
+
+## The art
+<a href="art.md"><img src="img/art/row.webp" width="100%" alt="Michelangelo in six styles, from pixels to Midnight ink"></a>
+
+Michelangelo in six styles, from the first pixels to the ink look of today. [See the styles, the ultimate drawings and the newest poses](art.md)
 
 ## How it plays
 | Key | What it does |

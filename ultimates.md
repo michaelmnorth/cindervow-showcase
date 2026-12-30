@@ -1,6 +1,6 @@
 # Ten ultimates
 
-[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
+[Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Art](art.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
 One big move per hero, all ten in the game.
 
@@ -31,3 +31,5 @@ One big move per hero, all ten in the game.
 When the whole party is ready, hold **R** and all four heroes strike together.
 
 ![Best Friends Club](img/scenes/best-friends-club.jpg)
+
+[See drawings from all ten ultimates](art.md#ultimates)
