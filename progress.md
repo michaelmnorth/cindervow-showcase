@@ -2,11 +2,12 @@
 
 [Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Art](art.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
-The newest build is **218**. Updated 28 December 2026.
+The newest build is **218**. Updated 29 December 2026.
 
 ## New
 | When | Build | What |
 |---|---|---|
+| 29 Dec | Art page | How the look was found, drawings from all ten ultimates and the newest poses: [see the art](art.md) |
 | 28 Dec | Trailer | Trailer 2: Ultimate Showcase is on the front page, with the ultimates of all ten heroes |
 | 28 Dec | Build 218 | New ultimates for Katie, Arrielle, Adam, Bernadette, Jason and Ryan |
 | 28 Dec | Build 216 | Two reworked team combos, a sharper ultimate for Elder Gray Cat, painted critical hits, and a fix for a freeze in level 1 |
@@ -15,20 +16,19 @@ The newest build is **218**. Updated 28 December 2026.
 | 27 Dec | Trailer | The first full trailer is on the front page: two and a half minutes, all ten heroes |
 | 27 Dec | Build 214 | Faster basic attacks for Michelangelo and Mattle, a better barbell throw, Ryan's new move Hard Yes, and new icons |
 | 27 Dec | Build 213 | Smoother on fast screens: up to 60 pictures a second |
-| 27 Dec | Build 212 | A moving title screen with all ten heroes, 44 new ability icons, a new barbell throw for Michelangelo and a drawn basic attack for Arrielle |
 
 ## Being worked on
 | What | Where it stands |
 |---|---|
+| **The start of the game** | a longer story before the first level, and a first level that flows from place to place |
 | **Basic attacks** | seven of ten heroes are done; Bernadette, Jason and Josephine are left |
-| **Ability icons** | 160 abilities, each with its own picture. The last few are being painted |
+| **Skills** | 116 new key poses for the other keys of all ten heroes are drawn; the drawings in between come next |
 
 ## Next
 | What | |
 |---|---|
-| **The start of the game** | a longer story before the first level, and a first level that flows from place to place |
+| **Ability icons** | the last few are painted and come with the next build, so every ability has its own picture |
 | **Launch Pad** | a new combo: Mattle slams the shield down, Bernadette jumps off it |
-| **Skills** | their own drawings for the other keys of all ten heroes |
 
 ## Hero by hero
 ✅ means it has its own drawings and is in the game. A dot means it still uses an earlier version.
