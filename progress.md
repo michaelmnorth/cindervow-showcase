@@ -2,11 +2,13 @@
 
 [Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Art](art.md) · [Before and after](before-after.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
-The newest build is **220**. Updated 30 December 2026.
+The newest build is **221**. Updated 31 December 2026.
 
 ## New
 | When | Build | What |
 |---|---|---|
+| 31 Dec | Build 221 | Jumping, going down, lying on the ground and getting up now have their own drawings for all ten heroes |
+| 31 Dec | Build 221 | Every boss has a voice, eight kinds of enemies tip over when beaten, hits are harder in the early levels, and the demon fight is reworked |
 | 30 Dec | Build 220 | The game now begins with a story: a scene for each of the ten heroes, the tavern, a first level that flows from place to place, and a giant demon to fight in four parts |
 | 30 Dec | Build 220 | Michelangelo's barbell throw is redrawn (feet planted, bar caught in one hand), more painted lights, and a second drawing for enemies when they're hit |
 | 30 Dec | Build 219 | Every ability has its own painted icon, Michelangelo's new barbell throw, a cleaner ink look for five heroes, painted lights and warning marks, and eight enemies that react when they're hit |
@@ -14,15 +16,13 @@ The newest build is **220**. Updated 30 December 2026.
 | 29 Dec | Art page | How the look was found, drawings from all ten ultimates and the newest poses: [see the art](art.md) |
 | 28 Dec | Trailer | Trailer 2: Ultimate Showcase is on the front page, with the ultimates of all ten heroes |
 | 28 Dec | Build 218 | New ultimates for Katie, Arrielle, Adam, Bernadette, Jason and Ryan |
-| 28 Dec | Build 216 | Two reworked team combos, a sharper ultimate for Elder Gray Cat, painted critical hits, and a fix for a freeze in level 1 |
-| 27 Dec | Build 215 | A world map on the tavern table, five towns to walk through, and levels 1 to 8 built anew |
 
 ## Being worked on
 | What | Where it stands |
 |---|---|
 | **Basic attacks** | seven of ten heroes are done; Bernadette, Jason and Josephine are left |
 | **Skills** | 116 new key poses for the other keys of all ten heroes are drawn; the drawings in between come next |
-| **Beaten enemies** | drawn falls for eight of them, so they tip over |
+| **Jumps** | smoother turns at takeoff and landing |
 
 ## Next
 | What | |
