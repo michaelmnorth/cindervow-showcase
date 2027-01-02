@@ -2,11 +2,13 @@
 
 [Front page](README.md) · [Heroes](heroes.md) · [Ultimates](ultimates.md) · [Art](art.md) · [Before and after](before-after.md) · [Combos](combos.md) · [Levels and bosses](levels.md) · [Progress](progress.md) · [Tools](tools.md)
 
-The newest build is **221**. Updated 31 December 2026.
+The newest build is **222**. Updated 1 January 2027.
 
 ## New
 | When | Build | What |
 |---|---|---|
+| 1 Jan | Build 222 | Every hero now turns, takes off and lands with their own drawings, standing or walking, and stops from a walk in their own way |
+| 1 Jan | Build 222 | The next area loads before you walk into it, every conversation can be skipped, the screen shows which key revives a fallen friend, and Jason's guitar is softer |
 | 31 Dec | Build 221 | Jumping, going down, lying on the ground and getting up now have their own drawings for all ten heroes |
 | 31 Dec | Build 221 | Every boss has a voice, eight kinds of enemies tip over when beaten, hits are harder in the early levels, and the demon fight is reworked |
 | 30 Dec | Build 220 | The game now begins with a story: a scene for each of the ten heroes, the tavern, a first level that flows from place to place, and a giant demon to fight in four parts |
@@ -14,15 +16,13 @@ The newest build is **221**. Updated 31 December 2026.
 | 30 Dec | Build 219 | Every ability has its own painted icon, Michelangelo's new barbell throw, a cleaner ink look for five heroes, painted lights and warning marks, and eight enemies that react when they're hit |
 | 30 Dec | Before and after | Old and new side by side: ultimates, basic attacks, title screen and icons. [See the changes](before-after.md) |
 | 29 Dec | Art page | How the look was found, drawings from all ten ultimates and the newest poses: [see the art](art.md) |
-| 28 Dec | Trailer | Trailer 2: Ultimate Showcase is on the front page, with the ultimates of all ten heroes |
-| 28 Dec | Build 218 | New ultimates for Katie, Arrielle, Adam, Bernadette, Jason and Ryan |
 
 ## Being worked on
 | What | Where it stands |
 |---|---|
+| **Shift dashes** | a dash with its own drawings for the other nine heroes, after Michelangelo's |
 | **Basic attacks** | seven of ten heroes are done; Bernadette, Jason and Josephine are left |
 | **Skills** | 116 new key poses for the other keys of all ten heroes are drawn; the drawings in between come next |
-| **Jumps** | smoother turns at takeoff and landing |
 
 ## Next
 | What | |
